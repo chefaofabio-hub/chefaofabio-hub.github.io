@@ -1,8 +1,8 @@
 {
-  "novidade_id": "2026-11-19 23:12",
-  "atualizado_em": "19/11/2026 23:12",
+  "novidade_id": "2026-11-21 09:55",
+  "atualizado_em": "21/11/2026 09:55",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
-  "assunto": "PSD recorre ao STF da decisão de Zanin e pede 2º turno ou suspensão da diplomação",
+  "assunto": "2º turno no Rio segue em aberto no STF; especialistas alertam para desgaste institucional",
   "resumo": "Nesta quinta (19/11), o PSD Nacional protocolou agravo regimental contra a decisão de Zanin que, em 12/11, indeferiu a liminar na ADPF 1362. O partido pede que o ministro reconsidere ou leve o caso ao plenário, e que o 2º turno ocorra antes da diplomação de Ruas (18/12) ou, se isso for inviável, que a diplomação seja suspensa. Em 17/11, a coligação já havia cobrado do TSE o julgamento dos embargos. O mérito da ADPF ainda não foi julgado.",
   "status": {
     "Inquérito STF (INQ 4.435)": "ARQUIVADO. Arquivado pelo relator André Mendonça, seguindo parecer da PGR (divulgado em 21/03/2025). Restava no STF o suposto caixa 2 de R$ 300 mil da Odebrecht na campanha de 2014; as provas da leniência foram anuladas. Fatos de 2010 e 2012 foram para a Justiça Eleitoral do RJ em 2019 e acabaram arquivados.",
@@ -21,6 +21,24 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "21/11/2026",
+      "novo": true,
+      "titulo": "Valor: decisão sobre 2º turno no Rio segue aberta no STF; especialistas veem risco de desgaste institucional",
+      "texto": "Juristas ouvidos pelo Valor lembram que Zanin rejeitou a ação do PSD por regras processuais e que o mérito ainda não foi decidido. O prazo é considerado apertado, e deixar a definição para 2027 pode gerar graves desgastes institucionais.",
+      "texto_completo": "Reportagem do Valor (Jan Niklas, 21/11/2026, 7h14) diz que a realização de um segundo turno na disputa pelo governo do Rio entre Eduardo Paes (PSD) e Douglas Ruas (PL) ainda segue aberta, com recursos pendentes no STF. Segundo juristas ouvidos, Zanin rejeitou a ação com base em regras processuais, mas o mérito do questionamento ainda não foi definido pela Corte. O texto afirma que o prazo até a eleição suplementar marcada para 6 de dezembro é considerado apertado e que uma eventual postergação da definição para 2027 pode gerar graves desgastes institucionais.",
+      "fonte": "Valor Econômico",
+      "url": "https://valor.globo.com/politica/noticia/2026/11/21/decisao-sobre-segundo-turno-no-rio-segue-aberta-e-pode-gerar-desgaste-institucional-avaliam-especialistas.ghtml"
+    },
+    {
+      "data": "20/11/2026",
+      "novo": true,
+      "titulo": "Esplanada: sem apoio de Lula e do TSE, Paes 'morre na praia' na busca pelo 2º turno",
+      "texto": "Segundo a coluna, aliados avisaram Paes de que ele não tem apoio de Lula nem de nenhum ministro do TSE para o 2º turno sub judice, e de que o PT já prepara candidatos próprios para a prefeitura e o governo do Rio.",
+      "texto_completo": "A Coluna Esplanada (20/11/2026, 9h55), em tom opinativo, afirma que Eduardo Paes (PSD-RJ) 'nadou, nadou, reclamou, chorou e morreu na praia'. Segundo a coluna, o ex-prefeito foi avisado por aliados cariocas com conexões em Brasília de que não tem apoio nenhum do presidente Lula nem de qualquer ministro do TSE para sua demanda de um segundo turno sub judice. A coluna diz ainda que Paes foi informado de que o PT já prepara candidatos próprios para a prefeitura e o governo do Rio de Janeiro.",
+      "fonte": "Coluna Esplanada",
+      "url": "https://www.colunaesplanada.com.br/sem-pt-e-tse-contra-paes-morre-na-praia-na-busca-por-2o-turno/"
+    },
     {
       "data": "19/11/2026",
       "novo": true,
