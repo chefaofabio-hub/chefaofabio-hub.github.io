@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-11-20 08:55",
-  "atualizado_em": "20/11/2026 08:55",
+  "novidade_id": "2026-12-01 08:58",
+  "atualizado_em": "01/12/2026 08:58",
   "status": {
     "relator": "Min. Cristiano Zanin",
     "liminar": "Indeferida em 12/11/2026 (decisão monocrática de Zanin). Mérito ainda não julgado.",
@@ -75,13 +75,21 @@
   ],
   "andamentos": [
     {
+      "data": "25/11/2026",
+      "titulo": "Imprensa (G1): STF julgará a ADPF 1362 no plenário virtual de 4 a 15/12; PGR e AGU contra a ação",
+      "texto": "Segundo o G1 (TV Globo, 25/11), a ADPF 1362 será julgada no plenário virtual do STF entre 4 e 15 de dezembro. O procurador-geral Paulo Gonet deu parecer contrário em 23/11 e a AGU também defendeu a rejeição. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
+      "texto_completo": "O G1 (reportagem de Lucas Soares, TV Globo, 25/11, 16h55) informou que o STF julgará, entre 4 e 15 de dezembro, a ação do PSD que pede segundo turno na eleição para o governo do Rio. O caso será analisado no plenário virtual, em que os ministros registram os votos no sistema eletrônico, sem sessão presencial. O relator é Cristiano Zanin.\n\nSegundo a reportagem, o procurador-geral da República, Paulo Gonet, deu parecer contrário à ação na segunda-feira (23/11), por entender que, encerrada a discussão na Justiça Eleitoral, existem outros instrumentos processuais que impedem o uso da ADPF como caminho para antecipar a análise do Supremo. A AGU também defendeu a rejeição, por haver recursos pendentes.\n\nO G1 lembra que o PSD recorreu em 19/11 da decisão de Zanin que negou a liminar em 12/11, pedindo reconsideração, o envio ao plenário ou a suspensão da diplomação, marcada para 18/12.\n\nInformação baseada na imprensa (G1; o Exame também noticiou a marcação do julgamento). Não consegui confirmar em fonte oficial do STF nesta checagem; o portal de processos não é acessível daqui. Não há notícia de resultado.",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/11/25/stf-julgara-em-plenario-virtual-acao-do-psd-que-pede-2o-turno-no-rj.ghtml",
+      "novo": true
+    },
+    {
       "data": "19/11/2026",
       "titulo": "Imprensa (G1, Conjur, Metrópoles): PSD interpõe agravo regimental contra a decisão de Zanin na ADPF 1362",
       "texto": "Segundo G1 e Conjur, o PSD Nacional recorreu em 19/11 da decisão de Zanin que negou a liminar. Pede reconsideração ou levar o caso ao Plenário e, se não houver 2º turno antes, a suspensão da diplomação. Informação da imprensa; não encontrei o documento em fonte oficial.",
       "texto_completo": "O g1 (19/11, 16h42) e a Conjur (19/11, 19h37) informaram que o PSD Nacional interpôs agravo regimental contra a decisão individual do ministro Cristiano Zanin, que em 12/11 negou a liminar na ADPF 1362. Segundo as reportagens, o partido pede que Zanin reconsidere e conceda a liminar; se ele mantiver o entendimento, que a questão seja submetida ao Plenário do STF.\n\nO PSD pede que o novo voto ocorra antes da diplomação ou, se isso for impossível, que a diplomação de Douglas Ruas seja suspensa até a definição do caso. Argumenta que a ADPF não é mero sucedâneo recursal, pois busca fixação de tese, cita a ADPF 33 e diz que não é parte no processo do TSE (onde recorrem a coligação de Paes e eleitores), logo não teria como recorrer ali.\n\nInformação baseada na imprensa; não encontrei a peça em fonte oficial nesta checagem (o portal do STF não foi acessível). Não há notícia de nova decisão de Zanin sobre o agravo nem de data de julgamento no Plenário.",
       "fonte": "G1 / Conjur",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/19/psd-recorre-ao-stf-por-2o-turno-no-rj-e-pede-suspensao-da-diplomacao-ate-decisao.ghtml",
-      "novo": true
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/19/psd-recorre-ao-stf-por-2o-turno-no-rj-e-pede-suspensao-da-diplomacao-ate-decisao.ghtml"
     },
     {
       "data": "17/11/2026",
@@ -324,6 +332,15 @@
   "stf_incidente": 7724240,
   "stf_nota": "ADPF 1362",
   "segundo_turno": [
+    {
+      "data": "30/11/2026",
+      "titulo": "O Globo: Paes leva ao TSE parecer de Ayres Britto a favor do 2º turno",
+      "texto": "Segundo O Globo (30/11), a coligação de Eduardo Paes juntou ao TSE parecer do ex-ministro do STF Carlos Ayres Britto, que defende manter os votos de Garotinho no cálculo e, assim, haver 2º turno. O TSE ainda não julgou os embargos.",
+      "texto_completo": "O Globo (Bernardo Mello, 30/11, 18h25) informou que a coligação de Eduardo Paes anexou ao TSE, por volta das 17h de segunda-feira (30/11), parecer do ex-ministro do STF Carlos Ayres Britto. O texto reitera a tese, até aqui não acatada pelo TSE, de que os votos de Anthony Garotinho devem ser mantidos na base de cálculo do resultado, o que levaria a um segundo turno entre Paes e Douglas Ruas.\n\nO parecer resgata entendimento do TSE de 2008, quando Ayres Britto presidia a Corte: votos anulados de candidato com pendência judicial não se somam, para fins de novas eleições, aos demais votos nulos.\n\nO G1 (22 e 23/11) noticiou ainda que o Ministério Público Eleitoral pediu ao TSE a rejeição dos embargos da coligação de Paes. Segundo a imprensa, o TSE ainda não marcou o julgamento dos embargos.",
+      "fonte": "O Globo",
+      "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/paes-apresenta-ao-tse-parecer-de-ex-ministro-do-stf-que-defende-segundo-turno-na-eleicao-ao-governo-do-rio.ghtml",
+      "novo": true
+    },
     {
       "data": "12/11/2026",
       "titulo": "G1/O Globo: PSB pede para entrar no TSE e defende 2º turno, apoiando embargos da coligação de Paes",
