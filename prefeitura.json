@@ -1,21 +1,47 @@
 {
-  "novidade_id": "2026-11-20 10:20",
-  "atualizado_em": "20/11/2026 10:20",
+  "novidade_id": "2026-12-01 08:55",
+  "atualizado_em": "01/12/2026 08:55",
   "contra": "Diário Oficial do Município",
   "assunto": "trocas no 1º escalão: secretários, subsecretários, chefes de gabinete e presidência/vice-presidência de empresas e autarquias municipais",
   "resumo": "Lista única de quem entrou e quem saiu. Cada card é uma troca publicada no Diário Oficial do Município do Rio.",
   "status": {
     "Fonte": "D.O. Rio (doweb.rio.rj.gov.br)",
     "Escopo": "Secretário, Subsecretário, Chefe de Gabinete e cúpula de empresa/autarquia",
-    "Período varrido": "16/09 a 19/11/2026 (edições principais; última main: 19/11 nº168, id 15018)"
+    "Período varrido": "16/09 a 01/12/2026 (edições principais; última main: 01/12 nº175, id 15029)"
   },
   "status_novos": [
     "Escopo"
   ],
   "itens": [
     {
-      "data": "13/11/2026",
+      "data": "27/11/2026",
       "novo": true,
+      "tipo": "nomeacao",
+      "pessoa_entrou": "Paula de Oliveira Camargo",
+      "cargo": "Subsecretário (DAS-10.A) – Subsecretaria de Empreendedorismo e Inovação",
+      "orgao": "Secretaria Municipal de Ciência, Tecnologia e Inovação",
+      "titulo": "Entrou Paula de Oliveira Camargo (antecessor não identificado)",
+      "texto": "Subsecretária de Empreendedorismo e Inovação da Secretaria Municipal de Ciência, Tecnologia e Inovação. Nomeação pela Resolução \"P\" nº 338, de 26/11/2026, com validade a partir de 01/11/2026.",
+      "fonte": "D.O. Rio nº 173 · 27/11/2026",
+      "url": "https://doweb.rio.rj.gov.br/portal/visualizacoes/html/15027/#e:15027",
+      "texto_completo": "No Diário Oficial do Município do Rio de 27/11/2026 (edição nº 173, id 15027), a Casa Civil publicou a Resolução \"P\" nº 338: Nomear Paula de Oliveira Camargo para o Cargo em Comissão de Subsecretário, símbolo DAS-10.A, código 100046, da Subsecretaria de Empreendedorismo e Inovação, da Secretaria Municipal de Ciência, Tecnologia e Inovação, com validade a partir de 1º de novembro de 2026. Visualização: https://doweb.rio.rj.gov.br/portal/visualizacoes/html/15027/#e:15027"
+    },
+    {
+      "data": "27/11/2026",
+      "novo": true,
+      "tipo": "saida",
+      "pessoa_saiu": "Gabriel Rodrigues Miceli",
+      "cargo": "Chefe de Gabinete (código 101915)",
+      "orgao": "Companhia Municipal de Energia e Iluminação (Rioluz)",
+      "titulo": "Saiu Gabriel Rodrigues Miceli (substituto ainda não nomeado)",
+      "texto": "Chefe de Gabinete da Presidência da Companhia Municipal de Energia e Iluminação. Dispensa pela Resolução \"P\" nº 337, de 26/11/2026, com validade a partir de 27/11/2026.",
+      "fonte": "D.O. Rio nº 173 · 27/11/2026",
+      "url": "https://doweb.rio.rj.gov.br/portal/visualizacoes/html/15027/#e:15027",
+      "texto_completo": "No Diário Oficial do Município do Rio de 27/11/2026 (edição nº 173, id 15027), a Casa Civil publicou a Resolução \"P\" nº 337: Dispensar Gabriel Rodrigues Miceli da Função de Confiança de Chefe de Gabinete, código 101915, da Chefia de Gabinete, da Presidência, da Companhia Municipal de Energia e Iluminação, com validade a partir de 27 de novembro de 2026. Visualização: https://doweb.rio.rj.gov.br/portal/visualizacoes/html/15027/#e:15027"
+    },
+    {
+      "data": "13/11/2026",
+      "novo": false,
       "tipo": "troca",
       "pessoa_entrou": "Andréa Henrique de Almeida",
       "pessoa_saiu": "Nathalie Maria Loureiro da Cruz",
@@ -29,7 +55,7 @@
     },
     {
       "data": "03/11/2026",
-      "novo": true,
+      "novo": false,
       "tipo": "saida",
       "pessoa_entrou": null,
       "pessoa_saiu": "Bernardo Figueiredo de Castro Ainbinder",
