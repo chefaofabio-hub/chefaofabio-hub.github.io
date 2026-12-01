@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-01 13:55",
-  "atualizado_em": "01/12/2026 13:55",
+  "novidade_id": "2026-12-01 17:50",
+  "atualizado_em": "01/12/2026 17:50",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "PSD leva ao TSE pareceres de Ayres Britto e da UERJ; STF julga ação do PSD de 4 a 15/12",
   "resumo": "Nesta segunda (30/11), a coligação de Paes apresentou ao TSE parecer de Carlos Ayres Britto a favor do 2º turno no Rio. No STF, o agravo do PSD na ADPF 1362 será julgado no plenário virtual de 4 a 15 de dezembro, antes da diplomação de Ruas (18/12); a PGR defendeu o encerramento da ação sem mérito.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "01/12/2026",
+      "novo": true,
+      "titulo": "CNN (Tainá Falcão): PSD cogita Paes no Ministério das Cidades se STF negar 2º turno; Lula estaria magoado com ele",
+      "texto": "Lula deve conversar com Kassab na próxima semana sobre o Ministério das Cidades. A pasta deve ser oferecida a Kassab, e o PSD tem Paes como alternativa caso o STF negue o 2º turno no Rio.",
+      "texto_completo": "Segundo o blog de Tainá Falcão na CNN Brasil (01/12/2026), Lula deve conversar com o presidente nacional do PSD, Gilberto Kassab, na próxima semana para tratar da composição do novo governo, e a expectativa é de que o comando do Ministério das Cidades seja oferecido ao próprio Kassab. Kassab teria manifestado resistência a entrar no ministério. Uma alternativa aventada pela sigla é a indicação de Eduardo Paes, caso o pedido de 2º turno no Rio seja negado pelo STF, 'como é a tendência'. Ainda segundo a CNN, Lula saiu das eleições de outubro magoado com Paes, por considerar que ele não se engajou suficientemente na campanha. Na mesma linha, o colunista Thomas Traumann (O Globo, 01/12) escreveu que, se o pedido do PSD for recusado no STF, Paes deve virar ministro das Cidades.",
+      "fonte": "CNN Brasil",
+      "url": "https://www.cnnbrasil.com.br/blogs/taina-falcao/politica/lula-e-kassab-devem-tratar-de-ministerio-das-cidades-na-proxima-semana/"
+    },
     {
       "data": "01/12/2026",
       "novo": true,
