@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-02 13:55",
-  "atualizado_em": "02/12/2026 13:55",
+  "novidade_id": "2026-12-03 06:00",
+  "atualizado_em": "03/12/2026 06:00",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "PSD leva ao TSE pareceres de Ayres Britto e da UERJ; STF julga ação do PSD de 4 a 15/12",
   "resumo": "Nesta segunda (30/11), a coligação de Paes apresentou ao TSE parecer de Carlos Ayres Britto a favor do 2º turno no Rio. No STF, o agravo do PSD na ADPF 1362 será julgado no plenário virtual de 4 a 15 de dezembro, antes da diplomação de Ruas (18/12); a PGR defendeu o encerramento da ação sem mérito.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "01/12/2026",
+      "novo": true,
+      "titulo": "Estadão: PSD indica Kassab para o Ministério das Cidades; Paes era cogitado para a pasta",
+      "texto": "O PSD indicou o presidente do partido, Gilberto Kassab, para o Ministério das Cidades no governo Lula 4. Paes vinha sendo citado nos bastidores para a pasta. A decisão final é de Lula, e o MDB tenta manter o ministério.",
+      "texto_completo": "Segundo o Estadão/Broadcast (01/12/2026), o PSD encaminhou a representantes do governo a indicação de Gilberto Kassab para comandar o Ministério das Cidades no governo Lula 4. A reportagem lembra que o ex-prefeito do Rio Eduardo Paes já foi cogitado como integrante do PSD favorito para ser contemplado com algum ministério, sendo uma das possibilidades aventadas nos bastidores para as Cidades. A decisão final caberá ao presidente Lula, que deve receber os partidos de centro nos próximos dias; o MDB, que hoje comanda a pasta, quer mantê-la.",
+      "fonte": "Estadão",
+      "url": "https://www.estadao.com.br/politica/psd-indica-kassab-para-cidades-governo-lula-avalia-e-mdb-tenta-manter-ministerio/"
+    },
     {
       "data": "02/12/2026",
       "novo": true,
