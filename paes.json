@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-03 06:00",
-  "atualizado_em": "03/12/2026 06:00",
+  "novidade_id": "2026-12-03 17:50",
+  "atualizado_em": "03/12/2026 17:50",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "PSD leva ao TSE pareceres de Ayres Britto e da UERJ; STF julga ação do PSD de 4 a 15/12",
   "resumo": "Nesta segunda (30/11), a coligação de Paes apresentou ao TSE parecer de Carlos Ayres Britto a favor do 2º turno no Rio. No STF, o agravo do PSD na ADPF 1362 será julgado no plenário virtual de 4 a 15 de dezembro, antes da diplomação de Ruas (18/12); a PGR defendeu o encerramento da ação sem mérito.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "03/12/2026",
+      "novo": true,
+      "titulo": "CartaCapital: PSB entra na ação do PSD no STF; entorno de Paes ainda aposta em 2º turno",
+      "texto": "Às vésperas do julgamento virtual no STF (4 a 15/12), a revista relata que o PSB decidiu entrar como parte na ação do PSD e que o entorno de Paes aposta numa futura reversão no TSE, mesmo se a posição de Zanin prevalecer.",
+      "texto_completo": "Reportagem de Maurício Thuswohl na CartaCapital (03/12/2026, 14h26) relata que o STF julga no plenário virtual, de 4 a 15/12, a admissibilidade da ADPF do PSD pelo 2º turno no Rio; o relator Cristiano Zanin, com apoio da AGU e da PGR, entende que a ação não cabe enquanto houver recursos no TSE. Segundo a revista, o PSB decidiu entrar como parte na ação do PSD. O advogado do partido, Felipe Santa Cruz (ex-presidente da OAB), afirma que 'o Direito ampara totalmente' o pedido e cita o parecer de Ayres Britto. A reportagem lembra como obstáculo que foi o próprio PSD quem questionou a candidatura de Garotinho antes da eleição. Procurado, Paes preferiu não se pronunciar; nos bastidores, tenta reconstruir pontes com Lula e o PT.",
+      "fonte": "CartaCapital",
+      "url": "https://www.cartacapital.com.br/politica/ainda-nao-acabou/"
+    },
     {
       "data": "01/12/2026",
       "novo": true,
