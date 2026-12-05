@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-04 11:55",
-  "atualizado_em": "04/12/2026 11:55",
+  "novidade_id": "2026-12-04 21:58",
+  "atualizado_em": "04/12/2026 21:58",
   "status": {
     "relator": "Min. Cristiano Zanin",
     "liminar": "Indeferida em 12/11/2026 (decisão monocrática de Zanin). Mérito ainda não julgado.",
@@ -76,12 +76,20 @@
   "andamentos": [
     {
       "data": "04/12/2026",
+      "titulo": "Imprensa (SBT News): Moraes acompanha voto de Zanin no plenário virtual contra a ação do PSD",
+      "texto": "Segundo o SBT News (04/12), Alexandre de Moraes acompanhou o relator Zanin no plenário virtual. Votação segue até 15/12 e exige seis votos. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
+      "texto_completo": "O SBT News (Vicklin Moraes, 04/12/2026) informou que o ministro Alexandre de Moraes acompanhou nesta sexta-feira (4) o voto do relator, Cristiano Zanin, contra o recurso do PSD que pede a realização de segundo turno no Rio de Janeiro entre Douglas Ruas (PL) e Eduardo Paes (PSD).\n\nSegundo a reportagem, o julgamento no plenário virtual vai até 15 de dezembro, três dias antes da diplomação de Ruas, e são necessários seis votos para formar maioria. A PGR já havia se manifestado contra a ação.\n\nA matéria lembra que a possibilidade de segundo turno não está totalmente descartada, porque ainda há recursos pendentes no TSE apresentados pela campanha de Paes. Informação da imprensa; ainda não confirmada em fonte oficial do STF. Não há decisão colegiada: o julgamento está em andamento.",
+      "fonte": "SBT News",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-acompanha-zanin-contra-2-turno-no-rio",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
       "titulo": "Imprensa: Zanin vota no plenário virtual para não conhecer a ADPF 1362; julgamento vai até 15/12",
       "texto": "Segundo CNN Brasil, O Globo e G1 (04/12), Zanin votou para extinguir a ação do PSD sem julgar o mérito, por uso de ADPF como substituto de recurso. Demais ministros votam até 15/12. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
       "texto_completo": "A CNN Brasil (Gabriel Boechat, 04/12/2026, 11h17), o O Globo, o G1 e o Congresso em Foco informaram que o relator da ADPF 1362, ministro Cristiano Zanin, votou nesta sexta-feira (4) no plenário virtual do STF para que a ação do PSD não seja conhecida, extinguindo-a sem analisar o mérito, por entender que a ADPF foi usada como instrumento paralelo ao sistema recursal, já que dois embargos de declaração contra o acórdão do TSE continuam pendentes de julgamento.\n\nSegundo as reportagens, o julgamento é do recurso (agravo) do PSD contra a decisão monocrática de 12/11 que indeferiu a liminar; os demais ministros têm até 15 de dezembro para votar. A CNN registra ainda que a PGR já se manifestou contra o prosseguimento da ação. Se o plenário acompanhar o relator, o TSE segue com a eleição de Douglas Ruas (PL) no primeiro turno sem que o STF examine o mérito.\n\nInformação da imprensa; ainda não confirmada aqui em fonte oficial do STF. Não há decisão colegiada: o julgamento está em andamento.",
       "fonte": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/politica/zanin-vota-para-rejeitar-pedido-do-psd-para-realizacao-de-2o-turno-no-rj/",
-      "novo": true
+      "url": "https://www.cnnbrasil.com.br/politica/zanin-vota-para-rejeitar-pedido-do-psd-para-realizacao-de-2o-turno-no-rj/"
     },
     {
       "data": "01/12/2026",
