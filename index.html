@@ -39,6 +39,7 @@
 <link rel="stylesheet" href="governo.css?v=1">
 <link rel="stylesheet" href="paes.css?v=1">
 <link rel="stylesheet" href="inv.css?v=19">
+<link rel="stylesheet" href="qr.css?v=1">
 <style id="nav4">/* Proposta A: cards grandes com gradiente */
 nav.nav{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px!important;background:transparent!important;box-shadow:none!important;border:0!important;padding:4px 6px 8px!important;border-radius:0!important;align-items:stretch!important}
 nav.nav a,nav.nav a.largo,nav.nav a.inteira{grid-column:auto!important;width:auto!important;justify-self:stretch!important;position:relative;overflow:visible!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-end!important;text-align:left!important;min-height:132px!important;height:auto!important;padding:16px 14px 14px!important;border-radius:20px!important;border:1.5px solid rgba(255,255,255,.45)!important;border-bottom:6px solid rgba(0,0,0,.45)!important;border-bottom-width:1px!important;color:#fff!important;text-decoration:none!important;font-weight:800!important;font-size:15px!important;line-height:1.15!important;white-space:normal!important;text-shadow:0 1px 2px rgba(0,0,0,.25)!important;box-shadow:0 6px 0 rgba(0,0,0,.35),0 10px 18px rgba(13,27,58,.3),inset 0 2px 0 rgba(255,255,255,.4)!important;transition:transform .08s,box-shadow .08s,border-bottom-width .08s!important}
@@ -60,8 +61,31 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 <style id="sairbtn">.vg-cab{position:relative}.vg-sair{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:linear-gradient(#ff5a5a,#c00);color:#fff;border:0;border-radius:14px;padding:11px 18px;font:800 18px Inter,system-ui,sans-serif;box-shadow:0 4px 0 #7a0000,0 6px 10px rgba(0,0,0,.35);cursor:pointer}.vg-sair:active{transform:translateY(calc(-50% + 3px));box-shadow:0 1px 0 #7a0000}#telaSair{position:fixed;inset:0;z-index:99999;background:#0b0f1a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;font-family:Inter,system-ui,sans-serif}#telaSair h2{font-size:30px;margin:14px 0}#telaSair p{color:#cbd5e1;font-size:16px;max-width:420px;line-height:1.45}#telaSair small{margin-top:28px;color:#94a3b8}</style>
 </head>
 <body>
-<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.35</span></div>
+<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.36</span></div>
 <div class="vg-cab"><img src="icons/olho-logo.png?v=4" alt="" width="44" height="44"><b>Vigia</b><button class="vg-sair" id="btnSair" aria-label="Sair do app">⏻ Sair</button></div>
+<div class="vg-qr-wrap">
+  <button type="button" class="vg-qr" id="btnQr" aria-label="Leitor de QR code">
+    <svg class="vg-qr-ico" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path fill="currentColor" fill-rule="evenodd" d="M2 2h11v11H2V2zm2.2 2.2v6.6h6.6V4.2H4.2zm2.3 2.3h2v2h-2v-2zM19 2h11v11H19V2zm2.2 2.2v6.6h6.6V4.2H21.2zm2.3 2.3h2v2h-2v-2zM2 19h11v11H2V19zm2.2 2.2v6.6h6.6v-6.6H4.2zm2.3 2.3h2v2h-2v-2z"/>
+      <rect x="19" y="19" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="23.4" y="19" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="27.8" y="19" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="19" y="23.4" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="27.8" y="23.4" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="19" y="27.8" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="23.4" y="27.8" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="27.8" y="27.8" width="3.2" height="3.2" fill="currentColor"/>
+      <rect x="15" y="5" width="2.2" height="2.2" fill="currentColor"/>
+      <rect x="15" y="9.5" width="2.2" height="2.2" fill="currentColor"/>
+      <rect x="5" y="15" width="2.2" height="2.2" fill="currentColor"/>
+      <rect x="9.5" y="15" width="2.2" height="2.2" fill="currentColor"/>
+      <rect x="15" y="15" width="2.2" height="2.2" fill="currentColor"/>
+      <rect x="23.4" y="15" width="2.2" height="2.2" fill="currentColor"/>
+      <rect x="15" y="23.4" width="2.2" height="2.2" fill="currentColor"/>
+    </svg>
+    <span class="vg-qr-lab">Leitor de QR code</span>
+  </button>
+</div>
 <nav class="nav" id="nav">
   <b class="ponto" id="pontoPesq" hidden style="display:none"></b><b class="ponto" id="pontoAnal" hidden style="display:none"></b><b class="ponto" id="pontoProx" hidden style="display:none"></b><b class="ponto" id="pontoConf" hidden style="display:none"></b><a href="#flavio" data-aba="flavio" class="nc n1"><span class="nav-ico" aria-hidden="true">🇧🇷</span><span class="nav-lab">Flávio Bolsonaro</span><b class="ponto" id="pontoFlavio" hidden title="novidade no caso Flávio">!</b><small>× Alexandre de Moraes</small></a><a href="#adpf" data-aba="adpf" class="nc n2"><span class="nav-ico" aria-hidden="true">⚖️</span><img src="icons/balanca-192.png" alt="" class="adpf-ico"><span class="nav-lab">ADPF 1362</span><b class="ponto" id="pontoAdpf" hidden title="novidade na ADPF">!</b><small>PSD no STF</small></a><a href="#ruas" data-aba="ruas" class="nc n3"><span class="nav-ico" aria-hidden="true">⚖️</span><span class="nav-lab">Douglas Ruas</span><b class="ponto" id="pontoRuas" hidden title="novidade no caso Ruas">!</b><small><i class="ass-d">Assunto:</i> Ministério Público</small></a><a href="#prefeitura" data-aba="prefeitura" class="nc n4"><span class="nav-ico" aria-hidden="true">🏛️</span><span class="nav-lab">Prefeitura do Rio</span><b class="ponto" id="pontoPrefeitura" hidden title="novidade na Prefeitura do Rio">!</b><small>quem entrou e quem saiu</small></a>
 <a href="#governo" data-aba="governo" class="nc n6"><span class="nav-ico" aria-hidden="true">📜</span><span class="nav-lab">Governo do Estado do Rio</span><b class="ponto" id="pontoGoverno" hidden title="novidade no Governo do Estado do Rio">!</b><small>quem entrou e quem saiu</small></a>
@@ -265,6 +289,27 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
   </div>
 </div>
 
+<div class="qr-modal" id="qrModal" hidden>
+  <div class="qr-topo">
+    <h2 id="qrTit">Ler QR code</h2>
+    <button type="button" class="qr-fechar" id="qrFechar">Fechar</button>
+  </div>
+  <div class="qr-vista" id="qrVista">
+    <video id="qrVideo" playsinline muted autoplay></video>
+    <canvas id="qrCanvas" hidden></canvas>
+    <div class="qr-mira" aria-hidden="true"></div>
+  </div>
+  <p class="qr-status" id="qrStatus"></p>
+  <div id="qrResultado" hidden>
+    <p id="qrTexto"></p>
+    <div class="qr-acoes">
+      <button type="button" id="qrAbrir" hidden>Abrir link</button>
+      <button type="button" id="qrCopiar">Copiar</button>
+      <button type="button" id="qrOutro">Ler outro</button>
+    </div>
+  </div>
+</div>
+
 <script src="app.js?v=108"></script>
 <script src="adpf.js?v=9"></script>
 <script src="flavio.js?v=12"></script>
@@ -273,6 +318,8 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 <script src="governo.js?v=1"></script>
 <script src="paes.js?v=1"></script>
 <script src="inv.js?v=6"></script>
+<script src="lib/jsQR.min.js"></script>
+<script src="qr.js?v=1"></script>
 <div id="telaSair" hidden style="display:none"><img src="icons/olho-logo.png?v=4" width="72" height="72" alt="" style="border-radius:16px"><h2>App encerrado</h2><p><b>iPhone:</b> deslize de baixo para cima e arraste o Vigia para cima para fechar.<br><b>Android:</b> toque no botão de apps recentes e deslize o Vigia para fechar.</p><small>Toque na tela para voltar</small></div>
 <script>(function(){var b=document.getElementById('btnSair'),t=document.getElementById('telaSair');b.onclick=function(){try{window.close()}catch(e){}if(/Android/i.test(navigator.userAgent)){try{var n=history.length;if(n>1)history.go(-(n-1));setTimeout(function(){history.back()},150)}catch(e){}}setTimeout(function(){if(!window.closed){t.hidden=false;t.style.display='flex'}},300)};t.onclick=function(){t.hidden=true;t.style.display='none'}})();</script>
 </body>
