@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-04 17:55",
-  "atualizado_em": "04/12/2026 17:55",
+  "novidade_id": "2026-12-06 05:55",
+  "atualizado_em": "06/12/2026 05:55",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Moraes acompanha Zanin: STF tem 2 a 0 para extinguir a ação do PSD por 2º turno no Rio; julgamento segue até 15/12",
   "resumo": "Nesta sexta (4), no plenário virtual do STF, o relator Cristiano Zanin e Alexandre de Moraes votaram para extinguir a ADPF 1362 do PSD sem analisar o mérito, por haver recurso pendente no TSE. Os demais ministros podem votar até 15/12, antes da diplomação de Ruas (18/12).",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "05/12/2026",
+      "novo": true,
+      "titulo": "R7: PSD ainda aposta em 2º turno com Paes, mas avalia 'aceno' a ele no governo Lula",
+      "texto": "Segundo o R7, o PSD mira Cidades (com Kassab) e Agricultura no Lula 4; oficialmente mantém o pedido de 2º turno para Paes no Rio, e o caminho em 2027 pode passar por um aceno ao ex-prefeito.",
+      "texto_completo": "R7 Planalto (Lis Cappi, 05/12/2026): o PSD de Gilberto Kassab pleiteia o Ministério das Cidades no governo Lula 4, com o próprio Kassab como indicado, e quer manter a Agricultura. A reportagem diz que o caminho em 2027 'poderia ainda passar por um aceno ao aliado Eduardo Paes'; oficialmente, o partido ainda aposta na candidatura de Paes ao governo do estado e mantém os pedidos de segundo turno, cuja possibilidade depende da Justiça.",
+      "fonte": "R7",
+      "url": "https://noticias.r7.com/prisma/r7-planalto/psd-mira-cidades-e-agricultura-e-mantem-expectativa-por-outras-pastas-na-cota-pessoal-de-lula-05122026/"
+    },
     {
       "data": "04/12/2026",
       "novo": true,
