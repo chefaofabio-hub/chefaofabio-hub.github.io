@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-04 21:58",
-  "atualizado_em": "04/12/2026 21:58",
+  "novidade_id": "2026-12-11 08:50",
+  "atualizado_em": "11/12/2026 08:50",
   "status": {
     "relator": "Min. Cristiano Zanin",
     "liminar": "Indeferida em 12/11/2026 (decisão monocrática de Zanin). Mérito ainda não julgado.",
@@ -75,13 +75,21 @@
   ],
   "andamentos": [
     {
+      "data": "07/12/2026",
+      "titulo": "Imprensa (Conjur, R7, A Crítica): Gilmar Mendes diverge de Zanin e vota para o STF analisar a ADPF; placar 2 a 1",
+      "texto": "Segundo Conjur (08/12), Gilmar Mendes votou no plenário virtual para que o STF analise a ADPF 1362, divergindo de Zanin e Moraes (que votaram para não conhecer). Placar: 2 a 1. Votação vai até 15/12. Informação da imprensa; não confirmada aqui em fonte oficial.",
+      "texto_completo": "A Conjur (08/12/2026) informou, e R7 e A Crítica (07/12) também noticiaram, que o decano Gilmar Mendes votou no plenário virtual para que o STF analise a ADPF 1362 do PSD, divergindo do relator Cristiano Zanin, que votou para não conhecer a ação por uso da ADPF como substituta de recurso.\n\nSegundo a Conjur, Gilmar sustentou que o Supremo tem admitido ADPF contra decisões judiciais que violem preceitos fundamentais, que a questão ultrapassa o caso concreto e que não há outro meio ágil e eficiente para resolver a controvérsia, estando atendida a subsidiariedade.\n\nO placar está 2 a 1 pela rejeição (Zanin e Moraes contra Gilmar). A sessão virtual segue aberta até 23h59 de 15/12; pedido de vista suspende e destaque leva ao plenário presencial. Informação da imprensa; não confirmada aqui em fonte oficial do STF. Não há decisão colegiada.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-08/gilmar-diverge-de-zanin-e-vota-para-que-stf-analise-pedido-de-2o-turno-no-rj/",
+      "novo": true
+    },
+    {
       "data": "04/12/2026",
       "titulo": "Imprensa (SBT News): Moraes acompanha voto de Zanin no plenário virtual contra a ação do PSD",
       "texto": "Segundo o SBT News (04/12), Alexandre de Moraes acompanhou o relator Zanin no plenário virtual. Votação segue até 15/12 e exige seis votos. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
       "texto_completo": "O SBT News (Vicklin Moraes, 04/12/2026) informou que o ministro Alexandre de Moraes acompanhou nesta sexta-feira (4) o voto do relator, Cristiano Zanin, contra o recurso do PSD que pede a realização de segundo turno no Rio de Janeiro entre Douglas Ruas (PL) e Eduardo Paes (PSD).\n\nSegundo a reportagem, o julgamento no plenário virtual vai até 15 de dezembro, três dias antes da diplomação de Ruas, e são necessários seis votos para formar maioria. A PGR já havia se manifestado contra a ação.\n\nA matéria lembra que a possibilidade de segundo turno não está totalmente descartada, porque ainda há recursos pendentes no TSE apresentados pela campanha de Paes. Informação da imprensa; ainda não confirmada em fonte oficial do STF. Não há decisão colegiada: o julgamento está em andamento.",
       "fonte": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-acompanha-zanin-contra-2-turno-no-rio",
-      "novo": true
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-acompanha-zanin-contra-2-turno-no-rio"
     },
     {
       "data": "04/12/2026",
@@ -356,13 +364,21 @@
   "stf_nota": "ADPF 1362",
   "segundo_turno": [
     {
+      "data": "07/12/2026",
+      "titulo": "Imprensa (Conjur, R7, A Crítica): Gilmar Mendes diverge de Zanin e vota para o STF analisar a ADPF; placar 2 a 1",
+      "texto": "Segundo Conjur (08/12), Gilmar Mendes votou no plenário virtual para que o STF analise a ADPF 1362, divergindo de Zanin e Moraes (que votaram para não conhecer). Placar: 2 a 1. Votação vai até 15/12. Informação da imprensa; não confirmada aqui em fonte oficial.",
+      "texto_completo": "A Conjur (08/12/2026) informou, e R7 e A Crítica (07/12) também noticiaram, que o decano Gilmar Mendes votou no plenário virtual para que o STF analise a ADPF 1362 do PSD, divergindo do relator Cristiano Zanin, que votou para não conhecer a ação por uso da ADPF como substituta de recurso.\n\nSegundo a Conjur, Gilmar sustentou que o Supremo tem admitido ADPF contra decisões judiciais que violem preceitos fundamentais, que a questão ultrapassa o caso concreto e que não há outro meio ágil e eficiente para resolver a controvérsia, estando atendida a subsidiariedade.\n\nO placar está 2 a 1 pela rejeição (Zanin e Moraes contra Gilmar). A sessão virtual segue aberta até 23h59 de 15/12; pedido de vista suspende e destaque leva ao plenário presencial. Informação da imprensa; não confirmada aqui em fonte oficial do STF. Não há decisão colegiada.",
+      "fonte": "Conjur",
+      "url": "https://conjur.com.br/2026-dez-08/gilmar-diverge-de-zanin-e-vota-para-que-stf-analise-pedido-de-2o-turno-no-rj/",
+      "novo": true
+    },
+    {
       "data": "30/11/2026",
       "titulo": "O Globo: Paes leva ao TSE parecer de Ayres Britto a favor do 2º turno",
       "texto": "Segundo O Globo (30/11), a coligação de Eduardo Paes juntou ao TSE parecer do ex-ministro do STF Carlos Ayres Britto, que defende manter os votos de Garotinho no cálculo e, assim, haver 2º turno. O TSE ainda não julgou os embargos.",
       "texto_completo": "O Globo (Bernardo Mello, 30/11, 18h25) informou que a coligação de Eduardo Paes anexou ao TSE, por volta das 17h de segunda-feira (30/11), parecer do ex-ministro do STF Carlos Ayres Britto. O texto reitera a tese, até aqui não acatada pelo TSE, de que os votos de Anthony Garotinho devem ser mantidos na base de cálculo do resultado, o que levaria a um segundo turno entre Paes e Douglas Ruas.\n\nO parecer resgata entendimento do TSE de 2008, quando Ayres Britto presidia a Corte: votos anulados de candidato com pendência judicial não se somam, para fins de novas eleições, aos demais votos nulos.\n\nO G1 (22 e 23/11) noticiou ainda que o Ministério Público Eleitoral pediu ao TSE a rejeição dos embargos da coligação de Paes. Segundo a imprensa, o TSE ainda não marcou o julgamento dos embargos.",
       "fonte": "O Globo",
-      "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/paes-apresenta-ao-tse-parecer-de-ex-ministro-do-stf-que-defende-segundo-turno-na-eleicao-ao-governo-do-rio.ghtml",
-      "novo": true
+      "url": "https://oglobo.globo.com/politica/noticia/2026/11/30/paes-apresenta-ao-tse-parecer-de-ex-ministro-do-stf-que-defende-segundo-turno-na-eleicao-ao-governo-do-rio.ghtml"
     },
     {
       "data": "12/11/2026",
