@@ -1,8 +1,8 @@
 // Service worker: guarda o "casco" do app para abrir rápido/offline e recebe os alertas de nova pesquisa.
 // Dados (TSE, pesquisas.json, push_endpoint.json) NUNCA vêm do cache se a rede responder.
-const VERSAO = "apuracao-pres-v131";
+const VERSAO = "apuracao-pres-v132";
 
-const CASCO = ["./", "index.html", "style.css?v=100", "app.js?v=108", "adpf.js?v=9", "adpf.css?v=5", "flavio.js?v=12", "flavio.css?v=4", "ruas.js?v=6", "ruas.css?v=1", "prefeitura.css?v=1", "prefeitura.js?v=1", "governo.css?v=1", "governo.js?v=1", "paes.css?v=1", "paes.js?v=1", "inv.css?v=19", "inv.js?v=6", "qr.css?v=1", "qr.js?v=1", "lib/jsQR.min.js", "manifest.json",
+const CASCO = ["./", "index.html", "style.css?v=100", "app.js?v=108", "adpf.js?v=9", "adpf.css?v=5", "flavio.css?v=4", "ruas.js?v=6", "ruas.css?v=1", "prefeitura.css?v=1", "prefeitura.js?v=1", "governo.css?v=1", "governo.js?v=1", "paes.css?v=1", "paes.js?v=1", "inv.css?v=19", "inv.js?v=6", "qr.css?v=1", "qr.js?v=1", "lib/jsQR.min.js", "manifest.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/balanca-192.png", "icons/balanca-logo.png", "icons/olho-logo.png"];
 const PESQ = "https://chefaofabio-hub.github.io/#pesquisas";
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSAO).then(c => c.addAll(CASCO)).then(() => self.skipWaiting())); });
