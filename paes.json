@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-11 05:55",
-  "atualizado_em": "11/12/2026 05:55",
+  "novidade_id": "2026-12-12 05:55",
+  "atualizado_em": "12/12/2026 05:55",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Gilmar diverge de Zanin: STF tem 2 a 1 pela extinção da ação do PSD por 2º turno no Rio; julgamento segue até 15/12",
   "resumo": "Na segunda (7), Gilmar Mendes votou para o STF analisar a ADPF 1362 do PSD; Zanin e Moraes votaram para extingui-la sem mérito, por haver recurso pendente no TSE. Os demais ministros podem votar até 15/12, antes da diplomação de Ruas (18/12).",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "11/12/2026",
+      "novo": true,
+      "titulo": "G1/Estadão: Kassab aceita convite de Lula e será ministro das Cidades; pasta para a qual Paes vinha sendo cogitado fica com o presidente do PSD",
+      "texto": "Gilberto Kassab aceitou nesta sexta (11) o convite de Lula para comandar o Ministério das Cidades a partir de 2027, após reunião no Alvorada. Paes vinha sendo citado nos bastidores como alternativa do PSD para a pasta.",
+      "texto_completo": "Segundo o blog de Natuza Nery no G1 (11/12/2026, 17h42), o presidente nacional do PSD, Gilberto Kassab, aceitou o convite do presidente reeleito Luiz Inácio Lula da Silva para ser o novo ministro das Cidades, após reunião no Palácio da Alvorada nesta sexta (11). O Estadão também noticiou que Lula escolheu Kassab para a pasta, e a Rádio Itatiaia informou que o PSD negocia ainda manter a Agricultura. Kassab já comandou o ministério no segundo governo Dilma. Desde o fim de novembro, o nome de Eduardo Paes era cogitado nos bastidores para o Ministério das Cidades (ver cards anteriores); as reportagens de hoje não citam Paes.",
+      "fonte": "G1 (Natuza Nery)",
+      "url": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml"
+    },
     {
       "data": "07/12/2026",
       "novo": true,
