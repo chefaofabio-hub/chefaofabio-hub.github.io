@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-12 05:55",
-  "atualizado_em": "12/12/2026 05:55",
+  "novidade_id": "2026-12-13 05:50",
+  "atualizado_em": "13/12/2026 05:50",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Gilmar diverge de Zanin: STF tem 2 a 1 pela extinção da ação do PSD por 2º turno no Rio; julgamento segue até 15/12",
   "resumo": "Na segunda (7), Gilmar Mendes votou para o STF analisar a ADPF 1362 do PSD; Zanin e Moraes votaram para extingui-la sem mérito, por haver recurso pendente no TSE. Os demais ministros podem votar até 15/12, antes da diplomação de Ruas (18/12).",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "13/12/2026",
+      "novo": true,
+      "titulo": "O Globo: sem 2º turno nem ministério, Paes avalia voltar à iniciativa privada",
+      "texto": "Paes disse a aliados que não quer ministério no governo Lula; com o STF pouco favorável ao 2º turno, a iniciativa privada é o destino mais provável. Prioridade do grupo é reeleger Cavaliere em 2028.",
+      "texto_completo": "Segundo O Globo (Caio Sartori, 13/12/2026), diante da possibilidade reduzida de o STF determinar 2º turno no Rio, Eduardo Paes tem futuro político incerto e vê a iniciativa privada como destino mais provável, como fez em 2016 ao trabalhar na BYD. Logo após a derrota, ele ligou para Gilberto Kassab e disse não ter interesse em ir para Brasília nem assumir ministério. No STF, Zanin e Moraes votaram contra a análise da ação do PSD e Gilmar Mendes a favor; o plenário virtual termina na terça-feira. Douglas Ruas (PL) será diplomado na próxima sexta-feira. Paes reforçou a aliados que a prioridade do grupo é reeleger Eduardo Cavaliere (PSD) na prefeitura em 2028.",
+      "fonte": "O Globo",
+      "url": "https://oglobo.globo.com/politica/noticia/2026/12/13/sem-segundo-turno-ou-vaga-em-ministerio-eduardo-paes-avalia-retorno-a-iniciativa-privada.ghtml"
+    },
     {
       "data": "11/12/2026",
       "novo": true,
