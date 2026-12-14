@@ -1,33 +1,49 @@
 {
-  "novidade_id": "2026-11-10 09:06",
-  "atualizado_em": "13/11/2026 08:55",
-  "contra": "Diário Oficial do Estado do Rio de Janeiro",
-  "assunto": "trocas no 1º escalão estadual: secretário e subsecretário de Estado, presidentes de autarquias e empresas, CEDAE e Águas do Rio (concessionária privada)",
-  "resumo": "Lista única de quem entrou e quem saiu. Cada card é uma troca publicada no DOERJ, com cargo, data e link da edição.",
-  "vazio": "Nenhuma troca nova de secretário, subsecretário de Estado ou presidente de autarquia/empresa estadual no Diário Oficial de 11, 12 e 13/11/2026 (Parte I). Última troca no escopo: 09/11/2026.",
-  "status": {
-    "Fonte": "DOERJ · ioerj.com.br",
-    "Escopo": "Secretário, Subsecretário de Estado, presidentes (inclui CEDAE)",
-    "Exceção": "Águas do Rio: concessionária privada",
-    "Fora": "Vices, diretores, cargos menores, Alerj, municípios",
-    "Período varrido": "03 a 13/11/2026 (Parte I; 07 e 08/11 sem edição; 09 e 10/11 lidas, só o ato de 09/11 no escopo; 11, 12 e 13/11 lidas, nenhum ato no escopo)"
+ "novidade_id": "2026-12-14 12:00",
+ "atualizado_em": "14/12/2026 12:00",
+ "contra": "Diário Oficial do Estado do Rio de Janeiro",
+ "assunto": "trocas no 1º escalão estadual: secretário e subsecretário de Estado, presidentes de autarquias e empresas, CEDAE e Águas do Rio (concessionária privada)",
+ "resumo": "Lista única de quem entrou e quem saiu. Cada card é uma troca publicada no DOERJ, com cargo, data e link da edição.",
+ "vazio": "Leitura 14/11 a 14/12/2026 parcial: edições acessíveis lidas pelos Atos do Governador; datas sem permissão de acesso (14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12) e Extra de 10/12 pendentes. Não é ausência de atos.",
+ "status": {
+  "Fonte": "DOERJ · ioerj.com.br",
+  "Escopo": "Secretário, Subsecretário de Estado, presidentes (inclui CEDAE)",
+  "Exceção": "Águas do Rio: concessionária privada",
+  "Fora": "Vices, diretores, cargos menores, Alerj, municípios",
+  "Período varrido": "03 a 13/11/2026 (Parte I; 07 e 08/11 sem edição; 09 e 10/11 lidas, só o ato de 09/11 no escopo; 11, 12 e 13/11 lidas, nenhum ato no escopo)"
+ },
+ "status_novos": [],
+ "itens": [
+  {
+   "data": "08/12/2026",
+   "novo": true,
+   "tipo": "saida",
+   "pessoa_entrou": "",
+   "pessoa_saiu": "Claudio de Castro Rizzo",
+   "cargo": "Subsecretário (Subsecretaria Executiva)",
+   "orgao": "Secretaria de Estado do Trabalho e Renda",
+   "esfera": "estadual",
+   "natureza": "exoneração",
+   "titulo": "Saiu Claudio de Castro Rizzo; sucessor não identificado",
+   "texto": "Exoneração de Claudio de Castro Rizzo do cargo de Subsecretário (Subsecretaria Executiva) da Secretaria de Estado do Trabalho e Renda, a contar de 07/12/2026. Sucessor não identificado na mesma matéria.",
+   "fonte": "DOERJ Parte I · 08/12/2026 · pág. 2 · matéria 2783028",
+   "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VFRCSk5FMVVRa1pPYW1OMFVWVmFSVkZUTURCU1JHaEVURlZGTTFGcVdYUlNhbGt3VDBSVk1sSkVXWGhOYTAxNA==&p=Mg==",
+   "texto_completo": "No DOERJ Parte I de 08/12/2026, pág. 2 (matéria Id 2783028), foi publicado Decreto de 07/12/2026 exonerando Claudio de Castro Rizzo do cargo de Subsecretário (símbolo SS) da Subsecretaria Executiva da Secretaria de Estado do Trabalho e Renda, com validade a contar de 07/12/2026 (processo SEI-400001/001156/2026). A matéria não traz nomeação de substituto; sucessor não identificado, sem inferir inexistência."
   },
-  "status_novos": [],
-  "itens": [
-    {
-      "data": "09/11/2026",
-      "novo": true,
-      "tipo": "troca",
-      "pessoa_entrou": "Leandro Diniz Moraes Pestana",
-      "pessoa_saiu": "Karine Tomaz Veiga",
-      "cargo": "Subsecretário de Administração",
-      "orgao": "Secretaria de Estado de Fazenda",
-      "titulo": "Entrou Leandro Diniz Moraes Pestana no lugar de Karine Tomaz Veiga",
-      "texto": "Subsecretário de Administração (Secretaria de Estado de Fazenda). Nomeação de Leandro Diniz Moraes Pestana vale a partir de 09/11/2026. Exoneração de Karine Tomaz Veiga, a pedido, a contar de 06/11/2026. Leandro deixou o cargo de Assessor Especial da mesma secretaria.",
-      "fonte": "DOERJ nº 204 · 09/11/2026",
-      "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VGxSTmVWRlZSVE5OYWtGMFVUQkdSRkY1TURCT2VrSkRURlJyZVUxVVVYUk5WRXBGVFdwYVExSnFiRUpQUkU1Q1RWUmpOVTVFVFhoTmFrVXdUMEU5UFE9PQ==",
-      "texto_completo": "No Diário Oficial do Estado do Rio de Janeiro de 09/11/2026 (edição nº 204, Parte I, pág. 1), nos Atos do Governador em exercício, foi publicado ato de 06/11/2026 com a seguinte troca no 1º escalão:\n\n• Exoneração, a pedido, de Karine Tomaz Veiga do cargo de Subsecretária de Administração da Secretaria de Estado de Fazenda, a contar de 06/11/2026.\n\n• Nomeação de Leandro Diniz Moraes Pestana para o cargo de Subsecretário de Administração da Secretaria de Estado de Fazenda, com validade a partir de 09/11/2026. Leandro deixou o cargo de Assessor Especial da mesma secretaria."
-    }
-  ],
-  "como_editar": "A rotina externa edita só este arquivo. Itens mais recentes no topo de itens. Cada item: data (dd/mm/aaaa), titulo, texto, texto_completo, fonte, url (link oficial do DOERJ), novo. Opcional: tipo (entrada|saida|troca|reconducao), pessoa_entrou, pessoa_saiu, cargo, orgao, rev, esfera, natureza. Escopo: Secretário e Subsecretário de Estado; presidente de autarquia ou empresa estadual, inclusive CEDAE. Águas do Rio é concessionária privada: natureza concessionaria_privada (ou o nome no órgão/título). O app mostra o selo e não trata o ato como nomeação do governador. Fora: vice, diretor que não seja presidente, cargo menor, Alerj, município, anúncio sem DOERJ. Sem ato verificado, deixe itens vazio e atualize vazio. Não invente nomes. Novidade: novo true no item, status_novos se a caixa mudou, troque novidade_id e atualizado_em. O ! do menu não marca tudo como lido; some só no item clicado (governo_vistos)."
+  {
+   "data": "09/11/2026",
+   "novo": false,
+   "tipo": "troca",
+   "pessoa_entrou": "Leandro Diniz Moraes Pestana",
+   "pessoa_saiu": "Karine Tomaz Veiga",
+   "cargo": "Subsecretário de Administração",
+   "orgao": "Secretaria de Estado de Fazenda",
+   "titulo": "Entrou Leandro Diniz Moraes Pestana no lugar de Karine Tomaz Veiga",
+   "texto": "Subsecretário de Administração (Secretaria de Estado de Fazenda). Nomeação de Leandro Diniz Moraes Pestana vale a partir de 09/11/2026. Exoneração de Karine Tomaz Veiga, a pedido, a contar de 06/11/2026. Leandro deixou o cargo de Assessor Especial da mesma secretaria.",
+   "fonte": "DOERJ nº 204 · 09/11/2026",
+   "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VGxSTmVWRlZSVE5OYWtGMFVUQkdSRkY1TURCT2VrSkRURlJyZVUxVVVYUk5WRXBGVFdwYVExSnFiRUpQUkU1Q1RWUmpOVTVFVFhoTmFrVXdUMEU5UFE9PQ==",
+   "texto_completo": "No Diário Oficial do Estado do Rio de Janeiro de 09/11/2026 (edição nº 204, Parte I, pág. 1), nos Atos do Governador em exercício, foi publicado ato de 06/11/2026 com a seguinte troca no 1º escalão:\n\n• Exoneração, a pedido, de Karine Tomaz Veiga do cargo de Subsecretária de Administração da Secretaria de Estado de Fazenda, a contar de 06/11/2026.\n\n• Nomeação de Leandro Diniz Moraes Pestana para o cargo de Subsecretário de Administração da Secretaria de Estado de Fazenda, com validade a partir de 09/11/2026. Leandro deixou o cargo de Assessor Especial da mesma secretaria."
+  }
+ ],
+ "como_editar": "A rotina externa edita só este arquivo. Itens mais recentes no topo de itens. Cada item: data (dd/mm/aaaa), titulo, texto, texto_completo, fonte, url (link oficial do DOERJ), novo. Opcional: tipo (entrada|saida|troca|reconducao), pessoa_entrou, pessoa_saiu, cargo, orgao, rev, esfera, natureza. Escopo: Secretário e Subsecretário de Estado; presidente de autarquia ou empresa estadual, inclusive CEDAE. Águas do Rio é concessionária privada: natureza concessionaria_privada (ou o nome no órgão/título). O app mostra o selo e não trata o ato como nomeação do governador. Fora: vice, diretor que não seja presidente, cargo menor, Alerj, município, anúncio sem DOERJ. Sem ato verificado, deixe itens vazio e atualize vazio. Não invente nomes. Novidade: novo true no item, status_novos se a caixa mudou, troque novidade_id e atualizado_em. O ! do menu não marca tudo como lido; some só no item clicado (governo_vistos)."
 }
