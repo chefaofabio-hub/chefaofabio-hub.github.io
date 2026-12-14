@@ -1,0 +1,82 @@
+{
+ "novidade_id": "2026-12-14 15:35",
+ "atualizado_em": "14/12/2026 15:35",
+ "contra": "6º Juizado Especial Cível da Capital (Lagoa) · TJRJ",
+ "assunto": "recurso da Leve remetido ao Conselho Recursal (decisão de 11/12, publicada em 14/12)",
+ "resumo": "Conferido duas vezes por dia no Diário de Justiça Eletrônico Nacional (DJEN). Cada card é uma publicação ou andamento, do mais recente para o mais antigo.",
+ "status": {
+  "Processo": "0803033-72.2026.8.19.0252 · Procedimento do Juizado Especial Cível",
+  "Órgão": "6º Juizado Especial Cível da Comarca da Capital – Lagoa (TJRJ)",
+  "Autor": "Fabio Lins e Silva Nery da Costa · adv. Sergio Lins e Silva Nery da Costa",
+  "Réu": "Leve Saúde Operadora de Planos de Saúde LTDA · adv. Paulo Roberto Dias Correa Junior",
+  "Assunto": "autorização de internação",
+  "Fase": "Recurso da Leve remetido ao Conselho Recursal",
+  "Última movimentação": "14/12/2026",
+  "Liminar": "concedida em 08/05/2026",
+  "Sentença": "18/08/2026 (homologação de projeto de sentença)",
+  "Embargos": "rejeitados em 31/08/2026",
+  "Recurso inominado": "21/09/2026 (da Leve)"
+ },
+ "status_novos": [],
+ "itens": [
+  {
+   "data": "14/12/2026",
+   "novo": true,
+   "origem": "DJEN",
+   "djen_id": 814624516,
+   "titulo": "Juiz recebe o recurso da Leve e manda o processo ao Conselho Recursal",
+   "texto": "Decisão de 11/12/2026: o juiz recebeu o recurso da Leve Saúde e, como as contrarrazões já estão nos autos, remeteu o processo ao Conselho Recursal.",
+   "texto_completo": "Intimação publicada no Diário de Justiça Eletrônico Nacional em 14/12/2026, sobre decisão assinada em 11/12/2026 pelo juiz substituto Carlos Eduardo Pimentel das Neves Reis, do 6º Juizado Especial Cível da Capital (Lagoa).\n\nEm resumo: o recurso é da Leve Saúde (ré), foi recebido no efeito devolutivo e, como já há contrarrazões, os autos seguem para o Conselho Recursal (segunda instância dos Juizados). Agora é aguardar o julgamento do recurso.\n\nTexto da publicação:\nAUTOR: FABIO LINS E SILVA NERY DA COSTA RÉU: LEVE SAUDE OPERADORA DE PLANOS DE SAUDE LTDA Recebo o recurso interposto pela parte ré no efeito devolutivo. Tendo em vista que já há contrarrazões nos autos, remetam-se os autos ao Eg. Conselho Recursal, com as nossas homenagens. Intimem-se. RIO DE JANEIRO, 11 de dezembro de 2026. CARLOS EDUARDO PIMENTEL DAS NEVES REIS Juiz Substituto",
+   "fonte": "DJEN · 14/12/2026",
+   "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?numeroProcesso=08030337220268190252"
+  },
+  {
+   "data": "23/09/2026",
+   "origem": "PJe",
+   "titulo": "Petição juntada ao processo",
+   "texto": "Petição protocolada em 23/09/2026, dois dias depois do recurso inominado.",
+   "texto_completo": "Andamento da consulta pública do PJe do TJRJ: petição protocolada em 23/09/2026, depois do recurso inominado de 21/09/2026.\n\nEste item não vem de publicação do Diário de Justiça; foi lido na consulta pública do PJe em 25/10/2026.",
+   "fonte": "Consulta pública PJe TJRJ · 25/10/2026"
+  },
+  {
+   "data": "21/09/2026",
+   "origem": "PJe",
+   "titulo": "Recurso inominado contra a sentença",
+   "texto": "Recurso inominado protocolado em 21/09/2026. A decisão de 11/12/2026 confirma que o recurso é da Leve Saúde.",
+   "texto_completo": "Andamento da consulta pública do PJe do TJRJ: recurso inominado protocolado em 21/09/2026. A autoria do recurso (Leve Saúde, ré) foi confirmada pela decisão de 11/12/2026, publicada no DJEN em 14/12/2026.\n\nEste item não vem de publicação do Diário de Justiça; foi lido na consulta pública do PJe em 25/10/2026.",
+   "fonte": "Consulta pública PJe TJRJ · 25/10/2026"
+  },
+  {
+   "data": "01/09/2026",
+   "origem": "DJEN",
+   "djen_id": 713614310,
+   "titulo": "Embargos de declaração rejeitados",
+   "texto": "Decisão de 31/08/2026: o juiz rejeitou os embargos de declaração. A sentença não tem obscuridade, contradição ou omissão.",
+   "texto_completo": "Intimação publicada no Diário de Justiça Eletrônico Nacional em 01/09/2026, sobre sentença assinada em 31/08/2026 pelo juiz substituto Carlos Eduardo Pimentel das Neves Reis.\n\nEm resumo: os embargos de declaração foram conhecidos, mas não receberam provimento. O juiz entendeu que o objetivo era mudar a decisão, o que se faz por recurso próprio.\n\nTexto da publicação:\nAUTOR: FABIO LINS E SILVA NERY DA COSTA RÉU: LEVE SAUDE OPERADORA DE PLANOS DE SAUDE LTDA A sentença embargada não apresenta obscuridade, contradição, omissão ou dúvida (artigo 48, da Lei 9099/95). Nela se apresentam consignados, com a devida fundamentação, os motivos que conduziram o julgador à decisão guerreada. Em verdade, o que pretende o embargante é alterar a decisão embargada, o que deve ser feito pela via adequada. Assim, conheço os embargos e não lhes dou provimento. P.R.I. RIO DE JANEIRO, 31 de agosto de 2026. CARLOS EDUARDO PIMENTEL DAS NEVES REIS Juiz Substituto",
+   "fonte": "DJEN · 01/09/2026",
+   "url": "https://comunicaapi.pje.jus.br/api/v1/comunicacao?numeroProcesso=08030337220268190252"
+  },
+  {
+   "data": "18/08/2026",
+   "origem": "PJe",
+   "titulo": "Sentença (homologação de projeto de sentença)",
+   "texto": "Sentença de 18/08/2026, por homologação de projeto de sentença.",
+   "texto_completo": "Andamento da consulta pública do PJe do TJRJ: sentença em 18/08/2026, por homologação de projeto de sentença.\n\nEste item não vem de publicação do Diário de Justiça; foi lido na consulta pública do PJe em 25/10/2026.",
+   "fonte": "Consulta pública PJe TJRJ · 25/10/2026"
+  },
+  {
+   "data": "11/05/2026",
+   "origem": "DJEN",
+   "djen_id": 606011695,
+   "djen_ids": [
+    606011695,
+    605870602
+   ],
+   "titulo": "Liminar: a juíza manda a Leve autorizar a internação",
+   "texto": "Decisão de 08/05/2026: a juíza mandou a Leve autorizar e custear a internação em até 24h, sob multa diária de R$ 1.000.",
+   "texto_completo": "Intimação publicada no Diário de Justiça Eletrônico Nacional em 11/05/2026, sobre decisão de tutela de urgência assinada em 08/05/2026 pela juíza titular Flavia Babu Capanema Tancredo.\n\nA juíza concedeu a tutela e mandou a Leve Saúde autorizar e custear a internação em até 24 horas, sob multa diária de R$ 1.000,00 em caso de descumprimento.\n\nO texto integral não é reproduzido aqui porque trata de dados de saúde.\n\nObservação: a decisão saiu em duas publicações no mesmo dia (11/05/2026), com o mesmo teor.",
+   "fonte": "DJEN · 11/05/2026"
+  }
+ ],
+ "como_editar": "Itens mais recentes no topo. Cada item: data, titulo, texto, texto_completo, fonte, url, novo, origem (DJEN|PJe), djen_id (id da publicação no DJEN; djen_ids se houver duplicatas). O script vigia_leve.sh compara os djen_id com a API do DJEN. Não incluir dados de saúde (diagnóstico, CID, laudo): o site é público."
+}

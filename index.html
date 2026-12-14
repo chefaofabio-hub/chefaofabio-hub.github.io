@@ -38,6 +38,7 @@
 <link rel="stylesheet" href="prefeitura.css?v=1">
 <link rel="stylesheet" href="governo.css?v=1">
 <link rel="stylesheet" href="paes.css?v=1">
+<link rel="stylesheet" href="leve.css?v=1">
 <link rel="stylesheet" href="inv.css?v=19">
 <link rel="stylesheet" href="qr.css?v=1">
 <style id="nav4">/* Proposta A: cards grandes com gradiente */
@@ -61,7 +62,7 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 <style id="sairbtn">.vg-cab{position:relative}.vg-sair{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:linear-gradient(#ff5a5a,#c00);color:#fff;border:0;border-radius:14px;padding:11px 18px;font:800 18px Inter,system-ui,sans-serif;box-shadow:0 4px 0 #7a0000,0 6px 10px rgba(0,0,0,.35);cursor:pointer}.vg-sair:active{transform:translateY(calc(-50% + 3px));box-shadow:0 1px 0 #7a0000}#telaSair{position:fixed;inset:0;z-index:99999;background:#0b0f1a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;font-family:Inter,system-ui,sans-serif}#telaSair h2{font-size:30px;margin:14px 0}#telaSair p{color:#cbd5e1;font-size:16px;max-width:420px;line-height:1.45}#telaSair small{margin-top:28px;color:#94a3b8}</style>
 </head>
 <body>
-<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.37</span></div>
+<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.38</span></div>
 <div class="vg-cab"><img src="icons/olho-logo.png?v=4" alt="" width="44" height="44"><b>Vigia</b><button class="vg-sair" id="btnSair" aria-label="Sair do app">⏻ Sair</button></div>
 <div class="vg-qr-wrap">
   <button type="button" class="vg-qr" id="btnQr" aria-label="Leitor de QR code">
@@ -90,6 +91,7 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
   <b class="ponto" id="pontoPesq" hidden style="display:none"></b><b class="ponto" id="pontoAnal" hidden style="display:none"></b><b class="ponto" id="pontoProx" hidden style="display:none"></b><b class="ponto" id="pontoConf" hidden style="display:none"></b><a href="#adpf" data-aba="adpf" class="nc n2"><span class="nav-ico" aria-hidden="true">⚖️</span><img src="icons/balanca-192.png" alt="" class="adpf-ico"><span class="nav-lab">ADPF 1362</span><b class="ponto" id="pontoAdpf" hidden title="novidade na ADPF">!</b><small>PSD no STF</small></a><a href="#ruas" data-aba="ruas" class="nc n3"><span class="nav-ico" aria-hidden="true">⚖️</span><span class="nav-lab">Douglas Ruas</span><b class="ponto" id="pontoRuas" hidden title="novidade no caso Ruas">!</b><small><i class="ass-d">Assunto:</i> Ministério Público</small></a><a href="#prefeitura" data-aba="prefeitura" class="nc n4"><span class="nav-ico" aria-hidden="true">🏛️</span><span class="nav-lab">Prefeitura do Rio</span><b class="ponto" id="pontoPrefeitura" hidden title="novidade na Prefeitura do Rio">!</b><small>quem entrou e quem saiu</small></a>
 <a href="#governo" data-aba="governo" class="nc n6"><span class="nav-ico" aria-hidden="true">📜</span><span class="nav-lab">Governo do Estado do Rio</span><b class="ponto" id="pontoGoverno" hidden title="novidade no Governo do Estado do Rio">!</b><small>quem entrou e quem saiu</small></a>
 <a href="#paes" data-aba="paes" class="nc n5"><span class="nav-ico" aria-hidden="true">🏛️</span><span class="nav-lab">Eduardo Paes</span><b class="ponto" id="pontoPaes" hidden title="novidade no caso Paes">!</b><small>ex-prefeito do Rio</small></a>
+<a href="#leve" data-aba="leve" class="nc n7"><span class="nav-ico" aria-hidden="true">⚖️</span><span class="nav-lab">Fabio x Leve Saúde</span><b class="ponto" id="pontoLeve" hidden title="novidade no processo contra a Leve Saúde">!</b><small>processo no 6º JEC</small></a>
 </nav>
 <div class="inst" id="inst" hidden>
   <button class="inst-btn" id="btnInst">📲 Instalar app <small>ícone na tela do celular</small></button>
@@ -297,11 +299,24 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
   </div>
 </div>
 
+<main class="quadro aba" id="aba-leve" hidden>
+ <div class="lv-topo">
+  <div class="lv-logo">⚖️</div>
+  <h1 style="font-size:clamp(18px,5.4vw,28px)">FABIO x LEVE SAÚDE</h1>
+  <div class="lv-contra" id="lvContra">6º Juizado Especial Cível da Capital (Lagoa)</div>
+  <div class="lv-assunto" id="lvAss"></div>
+  <div class="subt" id="lvRes"></div>
+  <div class="st" id="lvSt"></div>
+ </div>
+ <h2 class="tit">Andamento do processo</h2><p class="nota">Publicações e andamentos · mais recentes no topo</p><div id="lvLin"></div>
+ <div class="rod" id="lvAtu">Carregando…</div>
+</main>
+
 <script>
 // Aba "Flávio Bolsonaro" removida (pedido do Fabio, 11/12/2026). A tela inicial agora é a ADPF 1362.
 // Link antigo (#flavio), endereço sem aba ou aba desconhecida cai na ADPF 1362, sem erro.
 (function(){
- var OK=['adpf','ruas','prefeitura','governo','paes'],PADRAO='adpf';
+ var OK=['adpf','ruas','prefeitura','governo','paes','leve'],PADRAO='adpf';
  function valida(){return OK.indexOf(location.hash.slice(1))>=0}
  function corrigir(){if(valida())return;try{history.replaceState(null,'',location.pathname+location.search+'#'+PADRAO)}catch(e){location.hash='#'+PADRAO}}
  function mostrar(){
@@ -316,13 +331,14 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
  window.addEventListener('load',mostrar);
 })();
 </script>
-<script src="app.js?v=108"></script>
+<script src="app.js?v=109"></script>
 <script src="adpf.js?v=9"></script>
 <script src="ruas.js?v=6"></script>
 <script src="prefeitura.js?v=1"></script>
 <script src="governo.js?v=1"></script>
 <script src="paes.js?v=1"></script>
-<script src="inv.js?v=6"></script>
+<script src="leve.js?v=1"></script>
+<script src="inv.js?v=7"></script>
 <script src="lib/jsQR.min.js"></script>
 <script src="qr.js?v=1"></script>
 <div id="telaSair" hidden style="display:none"><img src="icons/olho-logo.png?v=4" width="72" height="72" alt="" style="border-radius:16px"><h2>App encerrado</h2><p><b>iPhone:</b> deslize de baixo para cima e arraste o Vigia para cima para fechar.<br><b>Android:</b> toque no botão de apps recentes e deslize o Vigia para fechar.</p><small>Toque na tela para voltar</small></div>
