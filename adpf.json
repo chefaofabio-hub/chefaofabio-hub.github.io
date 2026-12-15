@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-11 08:50",
-  "atualizado_em": "11/12/2026 08:50",
+  "novidade_id": "2026-12-14 21:55",
+  "atualizado_em": "14/12/2026 21:55",
   "status": {
     "relator": "Min. Cristiano Zanin",
     "liminar": "Indeferida em 12/11/2026 (decisão monocrática de Zanin). Mérito ainda não julgado.",
@@ -75,13 +75,22 @@
   ],
   "andamentos": [
     {
+      "data": "14/12/2026",
+      "titulo": "Imprensa (G1, Estadão, CNN, O Globo): Toffoli vota contra a ação do PSD; placar 3 a 1",
+      "texto": "Segundo o G1 (14/12, 18h43), Dias Toffoli acompanhou Zanin e Moraes pela extinção da ação do PSD no plenário virtual. Só Gilmar Mendes divergiu. Votação termina em 15/12. Informação da imprensa; não confirmada aqui em fonte oficial.",
+      "texto_completo": "O G1 (14/12/2026, 18h43), com Estadão, CNN Brasil e O Globo, informou que o ministro Dias Toffoli votou no plenário virtual do STF pela extinção da ação do PSD (ADPF 1362), acompanhando o relator Cristiano Zanin e Alexandre de Moraes. O placar ficou em 3 a 1 contra a ação; até agora apenas Gilmar Mendes divergiu, defendendo que o Supremo analise o mérito.\n\nA votação ainda não foi concluída: o STF tem dez ministros na votação e são necessários seis votos para formar maioria. A sessão virtual termina em 15/12.\n\nO PSD contesta a exclusão pelo TSE de 274.411 votos de Anthony Garotinho; sem eles, Douglas Ruas teria 50,88% e venceu no primeiro turno. Informação da imprensa; não confirmada aqui em fonte oficial do STF. Não há decisão colegiada final.",
+      "fonte": "G1",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/14/voto-stf-acao-do-psd-2o-turno-rj.ghtml",
+      "novo": true
+    },
+    {
       "data": "07/12/2026",
       "titulo": "Imprensa (Conjur, R7, A Crítica): Gilmar Mendes diverge de Zanin e vota para o STF analisar a ADPF; placar 2 a 1",
       "texto": "Segundo Conjur (08/12), Gilmar Mendes votou no plenário virtual para que o STF analise a ADPF 1362, divergindo de Zanin e Moraes (que votaram para não conhecer). Placar: 2 a 1. Votação vai até 15/12. Informação da imprensa; não confirmada aqui em fonte oficial.",
       "texto_completo": "A Conjur (08/12/2026) informou, e R7 e A Crítica (07/12) também noticiaram, que o decano Gilmar Mendes votou no plenário virtual para que o STF analise a ADPF 1362 do PSD, divergindo do relator Cristiano Zanin, que votou para não conhecer a ação por uso da ADPF como substituta de recurso.\n\nSegundo a Conjur, Gilmar sustentou que o Supremo tem admitido ADPF contra decisões judiciais que violem preceitos fundamentais, que a questão ultrapassa o caso concreto e que não há outro meio ágil e eficiente para resolver a controvérsia, estando atendida a subsidiariedade.\n\nO placar está 2 a 1 pela rejeição (Zanin e Moraes contra Gilmar). A sessão virtual segue aberta até 23h59 de 15/12; pedido de vista suspende e destaque leva ao plenário presencial. Informação da imprensa; não confirmada aqui em fonte oficial do STF. Não há decisão colegiada.",
       "fonte": "Conjur",
       "url": "https://conjur.com.br/2026-dez-08/gilmar-diverge-de-zanin-e-vota-para-que-stf-analise-pedido-de-2o-turno-no-rj/",
-      "novo": true
+      "novo": false
     },
     {
       "data": "04/12/2026",
@@ -89,7 +98,8 @@
       "texto": "Segundo o SBT News (04/12), Alexandre de Moraes acompanhou o relator Zanin no plenário virtual. Votação segue até 15/12 e exige seis votos. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
       "texto_completo": "O SBT News (Vicklin Moraes, 04/12/2026) informou que o ministro Alexandre de Moraes acompanhou nesta sexta-feira (4) o voto do relator, Cristiano Zanin, contra o recurso do PSD que pede a realização de segundo turno no Rio de Janeiro entre Douglas Ruas (PL) e Eduardo Paes (PSD).\n\nSegundo a reportagem, o julgamento no plenário virtual vai até 15 de dezembro, três dias antes da diplomação de Ruas, e são necessários seis votos para formar maioria. A PGR já havia se manifestado contra a ação.\n\nA matéria lembra que a possibilidade de segundo turno não está totalmente descartada, porque ainda há recursos pendentes no TSE apresentados pela campanha de Paes. Informação da imprensa; ainda não confirmada em fonte oficial do STF. Não há decisão colegiada: o julgamento está em andamento.",
       "fonte": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-acompanha-zanin-contra-2-turno-no-rio"
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/moraes-acompanha-zanin-contra-2-turno-no-rio",
+      "novo": false
     },
     {
       "data": "04/12/2026",
@@ -97,7 +107,8 @@
       "texto": "Segundo CNN Brasil, O Globo e G1 (04/12), Zanin votou para extinguir a ação do PSD sem julgar o mérito, por uso de ADPF como substituto de recurso. Demais ministros votam até 15/12. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
       "texto_completo": "A CNN Brasil (Gabriel Boechat, 04/12/2026, 11h17), o O Globo, o G1 e o Congresso em Foco informaram que o relator da ADPF 1362, ministro Cristiano Zanin, votou nesta sexta-feira (4) no plenário virtual do STF para que a ação do PSD não seja conhecida, extinguindo-a sem analisar o mérito, por entender que a ADPF foi usada como instrumento paralelo ao sistema recursal, já que dois embargos de declaração contra o acórdão do TSE continuam pendentes de julgamento.\n\nSegundo as reportagens, o julgamento é do recurso (agravo) do PSD contra a decisão monocrática de 12/11 que indeferiu a liminar; os demais ministros têm até 15 de dezembro para votar. A CNN registra ainda que a PGR já se manifestou contra o prosseguimento da ação. Se o plenário acompanhar o relator, o TSE segue com a eleição de Douglas Ruas (PL) no primeiro turno sem que o STF examine o mérito.\n\nInformação da imprensa; ainda não confirmada aqui em fonte oficial do STF. Não há decisão colegiada: o julgamento está em andamento.",
       "fonte": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/politica/zanin-vota-para-rejeitar-pedido-do-psd-para-realizacao-de-2o-turno-no-rj/"
+      "url": "https://www.cnnbrasil.com.br/politica/zanin-vota-para-rejeitar-pedido-do-psd-para-realizacao-de-2o-turno-no-rj/",
+      "novo": false
     },
     {
       "data": "01/12/2026",
@@ -105,7 +116,8 @@
       "texto": "Segundo a CBN (01/12), o PSD juntou aos embargos de declaração no TSE dois pareceres jurídicos, de Carlos Ayres Britto e de Daniel Sarmento e Aline Osorio (UERJ), sustentando que os votos de Garotinho não equivalem a nulos e que o 2º turno se impõe. Informação da imprensa; não confirmada aqui em fonte oficial.",
       "texto_completo": "A CBN (reportagem de Pedro Bohnenberger, 01/12/2026, 10h31) informou ter tido acesso a dois pareceres jurídicos protocolados pelo PSD no TSE, nos embargos de declaração contra a decisão que, após a anulação dos votos de Anthony Garotinho, retotalizou o resultado e proclamou Douglas Ruas (PL) eleito no primeiro turno.\n\nO primeiro parecer é do ex-presidente do TSE e do STF Carlos Ayres Britto. Para ele, votos dados a candidato que constava da urna e teve o registro indeferido depois não são votos nulos no sentido do art. 77 da Constituição; a escolha do eleitor permanece materialmente válida para a maioria absoluta e, como ninguém a alcançou na votação original, haveria segundo turno.\n\nA nota técnica de Daniel Sarmento e Aline Osorio, professores da UERJ, aponta duas omissões na decisão do TSE: votos a candidatos sub judice com registro depois indeferido não se confundem com votos originalmente nulos, e a convocação do segundo turno se estabiliza após a totalização do primeiro.\n\nInformação da imprensa; não confirmada aqui em fonte oficial do TSE ou do STF.",
       "fonte": "CBN",
-      "url": "https://cbn.globo.com/politica/noticia/2026/12/01/psd-apresenta-pareceres-ao-tse-para-defender-2o-turno-na-eleicao-do-rj.ghtml"
+      "url": "https://cbn.globo.com/politica/noticia/2026/12/01/psd-apresenta-pareceres-ao-tse-para-defender-2o-turno-na-eleicao-do-rj.ghtml",
+      "novo": false
     },
     {
       "data": "25/11/2026",
@@ -113,7 +125,8 @@
       "texto": "Segundo o G1 (TV Globo, 25/11), a ADPF 1362 será julgada no plenário virtual do STF entre 4 e 15 de dezembro. O procurador-geral Paulo Gonet deu parecer contrário em 23/11 e a AGU também defendeu a rejeição. Informação da imprensa; não confirmada aqui em fonte oficial do STF.",
       "texto_completo": "O G1 (reportagem de Lucas Soares, TV Globo, 25/11, 16h55) informou que o STF julgará, entre 4 e 15 de dezembro, a ação do PSD que pede segundo turno na eleição para o governo do Rio. O caso será analisado no plenário virtual, em que os ministros registram os votos no sistema eletrônico, sem sessão presencial. O relator é Cristiano Zanin.\n\nSegundo a reportagem, o procurador-geral da República, Paulo Gonet, deu parecer contrário à ação na segunda-feira (23/11), por entender que, encerrada a discussão na Justiça Eleitoral, existem outros instrumentos processuais que impedem o uso da ADPF como caminho para antecipar a análise do Supremo. A AGU também defendeu a rejeição, por haver recursos pendentes.\n\nO G1 lembra que o PSD recorreu em 19/11 da decisão de Zanin que negou a liminar em 12/11, pedindo reconsideração, o envio ao plenário ou a suspensão da diplomação, marcada para 18/12.\n\nInformação baseada na imprensa (G1; o Exame também noticiou a marcação do julgamento). Não consegui confirmar em fonte oficial do STF nesta checagem; o portal de processos não é acessível daqui. Não há notícia de resultado.",
       "fonte": "G1",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/11/25/stf-julgara-em-plenario-virtual-acao-do-psd-que-pede-2o-turno-no-rj.ghtml"
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/11/25/stf-julgara-em-plenario-virtual-acao-do-psd-que-pede-2o-turno-no-rj.ghtml",
+      "novo": false
     },
     {
       "data": "19/11/2026",
@@ -121,7 +134,8 @@
       "texto": "Segundo G1 e Conjur, o PSD Nacional recorreu em 19/11 da decisão de Zanin que negou a liminar. Pede reconsideração ou levar o caso ao Plenário e, se não houver 2º turno antes, a suspensão da diplomação. Informação da imprensa; não encontrei o documento em fonte oficial.",
       "texto_completo": "O g1 (19/11, 16h42) e a Conjur (19/11, 19h37) informaram que o PSD Nacional interpôs agravo regimental contra a decisão individual do ministro Cristiano Zanin, que em 12/11 negou a liminar na ADPF 1362. Segundo as reportagens, o partido pede que Zanin reconsidere e conceda a liminar; se ele mantiver o entendimento, que a questão seja submetida ao Plenário do STF.\n\nO PSD pede que o novo voto ocorra antes da diplomação ou, se isso for impossível, que a diplomação de Douglas Ruas seja suspensa até a definição do caso. Argumenta que a ADPF não é mero sucedâneo recursal, pois busca fixação de tese, cita a ADPF 33 e diz que não é parte no processo do TSE (onde recorrem a coligação de Paes e eleitores), logo não teria como recorrer ali.\n\nInformação baseada na imprensa; não encontrei a peça em fonte oficial nesta checagem (o portal do STF não foi acessível). Não há notícia de nova decisão de Zanin sobre o agravo nem de data de julgamento no Plenário.",
       "fonte": "G1 / Conjur",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/19/psd-recorre-ao-stf-por-2o-turno-no-rj-e-pede-suspensao-da-diplomacao-ate-decisao.ghtml"
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/19/psd-recorre-ao-stf-por-2o-turno-no-rj-e-pede-suspensao-da-diplomacao-ate-decisao.ghtml",
+      "novo": false
     },
     {
       "data": "17/11/2026",
@@ -129,7 +143,8 @@
       "texto": "Segundo a CNN Brasil, a defesa da coligação de Eduardo Paes pediu ao TSE nesta terça (17) que marque sessão para julgar os embargos de declaração pelo 2º turno no RJ, citando a decisão de Zanin na ADPF 1362. Informação baseada na imprensa; não encontrei documento oficial.",
       "texto_completo": "A CNN Brasil informou, em reportagem de 17/11 às 17h22, que a defesa da Coligação Juntos Para Mudar Coragem Para Reconstruir, de Eduardo Paes (PSD), cobrou nesta terça-feira (17) que o TSE marque uma sessão para analisar o recurso (embargos de declaração) pela realização do segundo turno no Rio.\n\nNa petição, a defesa cita a decisão do ministro Cristiano Zanin, relator da ADPF 1362 no STF, que registrou que o caso ainda não foi esgotado no TSE, onde os embargos aguardam julgamento, e que a ADPF não serve de atalho às vias recursais. A defesa pede celeridade e sustenta que votos dados a candidato que constava da urna, como Garotinho, não equivalem a votos nulos, e que os embargos devem ser acolhidos para suprir a omissão apontada.\n\nInformação baseada na imprensa; não encontrei a petição em fonte oficial nesta checagem. Não há notícia de nova decisão no STF nem de data de julgamento no TSE.",
       "fonte": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/eleicoes/coligacao-de-paes-cobra-julgamento-no-tse-de-recurso-por-2o-turno-no-rj/"
+      "url": "https://www.cnnbrasil.com.br/eleicoes/coligacao-de-paes-cobra-julgamento-no-tse-de-recurso-por-2o-turno-no-rj/",
+      "novo": false
     },
     {
       "data": "13/11/2026",
@@ -137,7 +152,8 @@
       "texto": "Segundo CBN e Valor, a AGU enviou ao STF na sexta (13) parecer contrário ao pedido liminar do PSD e favorável à decisão de Zanin. O argumento é processual: há recursos pendentes no TSE e a ADPF não serviria de atalho. O parecer da PGR não foi noticiado.",
       "texto_completo": "Segundo a CBN e o Valor Econômico, a Advocacia-Geral da União enviou na sexta-feira (13/11) ao Supremo parecer contrário ao pedido liminar do PSD na ADPF 1362. O documento, assinado pelo advogado-geral da União substituto, Flávio José Roman, segue o entendimento do relator, ministro Cristiano Zanin.\n\nO argumento é processual: ainda há recursos pendentes de julgamento no TSE e a ADPF não deve ser usada como atalho para suprimir instâncias. A AGU não analisou o mérito, isto é, se deve haver segundo turno. Segundo o Valor, o órgão também pediu que a decisão monocrática de Zanin seja submetida ao Plenário.\n\nO PSD afirmou, em nota citada pela CBN, que pretende aguardar a análise de mérito no STF, sem prazo definido. Informação baseada na imprensa; não encontrei o parecer da AGU em fonte oficial do STF nesta checagem. Nenhuma notícia sobre parecer da PGR.",
       "fonte": "CBN / Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/11/13/agu-se-manifesta-contra-acao-do-psd-no-stf-que-pede-segundo-turno-no-rio-de-janeiro.ghtml"
+      "url": "https://valor.globo.com/politica/noticia/2026/11/13/agu-se-manifesta-contra-acao-do-psd-no-stf-que-pede-segundo-turno-no-rio-de-janeiro.ghtml",
+      "novo": false
     },
     {
       "data": "12/11/2026",
@@ -145,7 +161,8 @@
       "texto": "Na decisão monocrática de 12/11, Zanin indeferiu o pedido liminar, por ora, por entender que a ADPF foi usada como substituto de recurso enquanto há embargos pendentes no TSE. O mérito não foi julgado. Ele determinou que se aguarde a regular instrução do feito e anotou que AGU e PGR ainda não se manifestaram.",
       "texto_completo": "A nota oficial do STF, publicada às 19h43 de 12/11, e a íntegra da decisão monocrática na medida cautelar da ADPF 1362 confirmam que o relator, ministro Cristiano Zanin, indeferiu a liminar pedida pelo diretório nacional do PSD.\n\nEm análise preliminar, Zanin considerou que a ADPF foi utilizada em substituição a recurso. Segundo o ministro, o processo eleitoral no TSE (Recurso Ordinário Eleitoral 0602359-26.2026.6.19.0000) ainda tem embargos de declaração pendentes de julgamento, e o caso ainda pode chegar ao STF por recurso extraordinário. Ele também apontou aparente inadequação da via eleita e violação do princípio da subsidiariedade (art. 4º, § 1º, da Lei 9.882/1999).\n\nNo dispositivo, escreveu: “Posto isso, por ora, indefiro o pedido liminar.” Em seguida, determinou: “Aguarde-se a regular instrução do feito.” Na mesma decisão, registrou que ainda não constam nos autos as informações da Advocacia-Geral da União nem o parecer da Procuradoria-Geral da República, e admitiu o PDT como amicus curiae. O mérito da ADPF não foi julgado.",
       "fonte": "STF (notícias)",
-      "url": "https://noticias.stf.jus.br/postsnoticias/por-questoes-processuais-relator-nega-pedido-do-psd-para-realizar-segundo-turno-das-eleicoes-no-rj/"
+      "url": "https://noticias.stf.jus.br/postsnoticias/por-questoes-processuais-relator-nega-pedido-do-psd-para-realizar-segundo-turno-das-eleicoes-no-rj/",
+      "novo": false
     },
     {
       "data": "11/11/2026",
@@ -153,7 +170,8 @@
       "texto": "Segundo a coluna de Bela Megale (O Globo), replicada por Valor e O Dia, Zanin disse a interlocutores que dará encaminhamento ao caso em até 15 dias. Ele ainda avalia decidir sozinho sobre a liminar ou levar ao plenário. Não há decisão confirmada.",
       "texto_completo": "Segundo a colunista Bela Megale, do O Globo, publicada em 11/11 e reproduzida pelo Valor Econômico e pelo O Dia, o ministro Cristiano Zanin disse a interlocutores que pretende definir em até 15 dias os próximos passos da ADPF 1362, do PSD.\n\nAinda conforme a imprensa, ele avalia se toma uma decisão monocrática sobre a liminar ou se envia o pedido diretamente ao plenário do STF, e sinalizou internamente que dará encaminhamento nos próximos dias.\n\nEssas informações vêm de interlocutores citados pela imprensa, sem confirmação em fonte oficial do STF. Nenhuma decisão sobre a liminar foi noticiada.",
       "fonte": "Valor Econômico",
-      "url": "https://valor.globo.com/politica/noticia/2026/11/11/zanin-dara-andamento-a-pedido-de-segundo-turno-no-rio-em-breve-e-avalia-possibilidade-de-liminar.ghtml"
+      "url": "https://valor.globo.com/politica/noticia/2026/11/11/zanin-dara-andamento-a-pedido-de-segundo-turno-no-rio-em-breve-e-avalia-possibilidade-de-liminar.ghtml",
+      "novo": false
     },
     {
       "data": "10/11/2026",
@@ -161,7 +179,8 @@
       "texto": "A CNN Brasil informa que Zanin recebeu os advogados de Paes e já avisou a interlocutores que não pretende julgar antes da manifestação de todos os órgãos. A AGU, que pediu vista em 29/10, deve falar nos próximos dias. Não há decisão sobre a liminar.",
       "texto_completo": "A CNN Brasil, em texto de 10/11 às 21h28, relata que o ministro Cristiano Zanin recebeu os advogados Felipe Santa Cruz e Gustavo Schmidt, que representam Eduardo Paes (PSD), para tratar da ADPF 1362. Eles reforçaram o argumento de que os votos de Anthony Garotinho não poderiam alterar a base de cálculo que define a necessidade de segundo turno.\n\nSegundo a CNN, Zanin já deixou claro a interlocutores e às partes que não pretende julgar o caso antes da manifestação de todos os órgãos consultados. A expectativa é que a AGU, que pediu vista em 29/10, se manifeste nos próximos dias, abrindo caminho para o parecer da PGR.\n\nA reportagem afirma ainda que a data-limite para um segundo turno seria 6 de dezembro, e que a defesa também trabalha com a hipótese de eleição extraordinária em 10 de janeiro. Essas informações vêm da imprensa, sem confirmação em fonte oficial do STF; nenhuma decisão sobre a liminar foi noticiada.",
       "fonte": "CNN Brasil",
-      "url": "https://www.cnnbrasil.com.br/politica/zanin-recebe-advogados-de-paes-em-reuniao-sobre-segundo-turno-no-rio/"
+      "url": "https://www.cnnbrasil.com.br/politica/zanin-recebe-advogados-de-paes-em-reuniao-sobre-segundo-turno-no-rio/",
+      "novo": false
     },
     {
       "data": "10/11/2026",
@@ -169,7 +188,8 @@
       "texto": "Segundo o iG, o ministro Cristiano Zanin recebeu na tarde de 10/11 os advogados de Eduardo Paes para discutir a ADPF 1362. Não há notícia de decisão sobre a liminar.",
       "texto_completo": "O portal iG informou, em texto atualizado às 16h53 de 10/11, que o ministro Cristiano Zanin, relator da ADPF 1362, receberia na tarde desta terça-feira os advogados do ex-prefeito Eduardo Paes (PSD) para discutir a ação que busca garantir o segundo turno para governador do Rio.\n\nA reportagem recapitula que o PSD pede que os votos de Anthony Garotinho continuem na base de cálculo da maioria absoluta. A informação da reunião vem da imprensa; não há confirmação em fonte oficial do STF consultada, e nenhuma decisão sobre a liminar foi noticiada.",
       "fonte": "iG",
-      "url": "https://ultimosegundo.ig.com.br/politica/2026-11-10/zanin-recebe-defesa-de-paes-em-acao-para-reabrir-2-turno-no-rj.html"
+      "url": "https://ultimosegundo.ig.com.br/politica/2026-11-10/zanin-recebe-defesa-de-paes-em-acao-para-reabrir-2-turno-no-rj.html",
+      "novo": false
     },
     {
       "data": "03/11/2026",
@@ -177,7 +197,8 @@
       "texto": "O portal do STF registra, em 3/11, que a ADPF 1362 voltou conclusa ao ministro Cristiano Zanin. Não há decisão sobre a liminar; também não aparece parecer da AGU nem da PGR.",
       "texto_completo": "A consulta ao portal de processos do STF em 6/11 mostrou dois andamentos novos em 3/11, posteriores à vista à AGU de 27/10.\n\nO mais recente é o registro \"Conclusos ao(à) Relator(a)\", com a descrição oficial de que o processo foi encaminhado para análise do ministro responsável pelo caso — Cristiano Zanin. Logo abaixo aparece a petição 137512/2026, de 3/11 às 16h54, classificada como Procuração/Substabelecimento.\n\nNão há, no andamento oficial até essa consulta, registro de parecer da Advocacia-Geral da União, de vista ou parecer da PGR, nem de decisão do relator sobre a liminar pedida pelo PSD. A faixa de status da liminar permanece \"Sem decisão\".",
       "fonte": "Portal do STF (andamentos da ADPF 1362)",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "03/11/2026",
@@ -185,7 +206,8 @@
       "texto": "Em 3/11, às 16h54, foi protocolada a petição 137512 (procuração/substabelecimento). Em seguida o processo ficou concluso ao relator. Liminar ainda sem decisão.",
       "texto_completo": "No mesmo 3/11, o portal do STF registra a petição 137512/2026, protocolada às 16h54 e descrita como Procuração/Substabelecimento. É um ato processual de representação, não uma decisão.\n\nDepois dessa petição, o sistema aponta o processo como concluso ao relator Cristiano Zanin. Continua sem registro de parecer da AGU ou da PGR e sem decisão sobre a liminar.",
       "fonte": "Portal do STF (andamentos da ADPF 1362)",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "27/10/2026",
@@ -193,7 +215,8 @@
       "texto": "O andamento oficial da ADPF 1362, consultado em 29/10, confirma que em 27/10 o TSE prestou as informações pedidas por Zanin (ofício GAB-PRES nº 5324/2026, petição 135321) e que o processo foi com vista à AGU. Não há registro de parecer da AGU, da PGR nem de decisão sobre a liminar.",
       "texto_completo": "A consulta ao portal de processos do STF feita na manhã de 29/10 trouxe pela primeira vez a confirmação oficial do que até então só tinha sido noticiado pela imprensa. Em 27/10 foram registrados três andamentos: a juntada da comunicação da decisão de 16/10 (com força de mandado e ofício) entregue ao presidente do TSE em 19/10; a petição 135321/2026, que é o ofício GAB-PRES nº 5324/2026 do Tribunal Superior Eleitoral, que presta informações e encaminha decisão; e a vista à Advocacia-Geral da União.\n\nCom isso ficam confirmadas as notícias de 27/10 sobre a resposta do presidente do TSE, ministro Kassio Nunes Marques, e o envio da ação à AGU. Segundo o site Rio Diário, a resposta do TSE é de 23/10 e só entrou no processo em 27/10.\n\nAté a consulta de 29/10 não aparecia nenhum andamento posterior: nem parecer da AGU, nem vista ou parecer da PGR, nem decisão do ministro Cristiano Zanin sobre a liminar. Pelo rito do art. 5º da Lei 9.882/1999, depois das manifestações da AGU e da PGR o relator pode decidir sozinho, com referendo do plenário, ou levar o pedido ao plenário.",
       "fonte": "Portal do STF (andamentos da ADPF 1362)",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "27/10/2026",
@@ -201,7 +224,8 @@
       "texto": "Segundo o site Prensa de Babel, a movimentação mais recente da ADPF 1362, divulgada em 27/10, foi o envio da ação à AGU. A PGR também deve se manifestar. A liminar continua sem decisão.",
       "texto_completo": "O site Prensa de Babel publicou na manhã de 28/10 que a ADPF 1362 teve nova movimentação no STF: o processo, sob relatoria de Cristiano Zanin, foi encaminhado à Advocacia-Geral da União para manifestação, movimentação que teria sido divulgada na terça-feira (27). A informação não foi confirmada em fonte oficial do STF, porque o portal de processos não pôde ser consultado.\n\nEsse passo segue o rito definido por Zanin no despacho de 16/10: primeiro as informações do TSE (já enviadas pelo presidente Kassio Nunes Marques), depois vista à AGU e à PGR, cada uma com prazo de cinco dias. A PGR ainda deve se manifestar.\n\nAté a publicação, o STF não tinha determinado a realização do 2º turno e a liminar pedida pelo PSD continuava sem decisão.",
       "fonte": "Prensa de Babel",
-      "url": "https://prensadebabel.com.br/acao-do-psd-por-segundo-turno-no-rio-tem-nova-movimentacao-no-stf-e-mobiliza-apoiadores/"
+      "url": "https://prensadebabel.com.br/acao-do-psd-por-segundo-turno-no-rio-tem-nova-movimentacao-no-stf-e-mobiliza-apoiadores/",
+      "novo": false
     },
     {
       "data": "27/10/2026",
@@ -209,98 +233,112 @@
       "texto": "Segundo a coluna de Basília Rodrigues no SBT News, o presidente do TSE, Kassio Nunes Marques, enviou a Zanin as informações pedidas e disse que não era viável fazer o 2º turno para governador junto com a eleição de 25/10. A liminar continua sem decisão.",
       "texto_completo": "De acordo com a coluna de Basília Rodrigues no SBT News, publicada em 27/10, o presidente do Tribunal Superior Eleitoral, ministro Kassio Nunes Marques, já respondeu ao pedido de informações feito pelo ministro Cristiano Zanin na ADPF 1362. Essa resposta ainda não aparece confirmada em fonte oficial do STF, então a informação é da coluna.\n\nNa manifestação, Nunes Marques afirma que não seria viável incluir a eleição para governador do Rio no dia 25 de outubro, porque as urnas já estavam preparadas e lacradas sem a previsão desse cargo. Incluir a votação exigiria gerar novas mídias, fazer nova carga e nova lacração das urnas, com cerimônias públicas e fiscalização, o que, segundo ele, não caberia no prazo que restava.\n\nEle também defende o mérito da decisão do TSE: diz que a inelegibilidade de Garotinho foi reconhecida por unanimidade no TRE-RJ e reafirmada pelo relator no TSE, Floriano de Azevedo Marques, de forma amplamente divulgada, e que por isso o eleitor tinha ciência do elevado risco de anulação dos votos. Com a exclusão dos 274.411 votos de Garotinho, Douglas Ruas teria passado a ter 52,59% dos votos válidos, segundo o texto citado pela coluna.\n\nO próximo passo previsto no despacho de Zanin é a manifestação da AGU e da PGR. A liminar pedida pelo PSD continua sem decisão.",
       "fonte": "SBT News (Coluna da Basília)",
-      "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/kassio-se-opoe-a-nova-eleicao-no-rj-em-resposta-a-zanin"
+      "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/kassio-se-opoe-a-nova-eleicao-no-rj-em-resposta-a-zanin",
+      "novo": false
     },
     {
       "data": "22/10/2026",
       "titulo": "Nova petição de amicus curiae",
       "texto": "Protocolada petição de amicus curiae nº 133549 às 21:36. Liminar ainda sem decisão.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "20/10/2026",
       "titulo": "Despacho publicado no DJE",
       "texto": "Publicação no DJE do despacho do Min. Zanin (divulgado em 19/10). Liminar ainda sem decisão.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "19/10/2026",
       "titulo": "Nova petição de amicus curiae",
       "texto": "Protocolada petição de amicus curiae nº 131510 às 20:09.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "19/10/2026",
       "titulo": "Ofício enviado ao TSE",
       "texto": "Certidão: decisão com força de ofício-mandado (16/10) e cópia da inicial enviadas ao Presidente do TSE por e-mail.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "19/10/2026",
       "titulo": "Zanin pede informações ao TSE",
       "texto": "Despacho de 16/10 (registrado em 19/10): Zanin adota o rito do art. 5º da Lei 9.882/99, pede informações ao TSE em 5 dias e depois manifestação da AGU e da PGR. Não decide liminar nem mérito.",
       "fonte": "Portal do STF / ConJur / CBN",
-      "url": "https://conjur.com.br/2026-out-19/zanin-pede-informacoes-ao-tse-sobre-acao-por-2o-turno-no-rio/"
+      "url": "https://conjur.com.br/2026-out-19/zanin-pede-informacoes-ao-tse-sobre-acao-por-2o-turno-no-rio/",
+      "novo": false
     },
     {
       "data": "16/10/2026",
       "titulo": "Nova petição de amicus curiae",
       "texto": "Protocolada nova petição de amicus curiae (nº 131051) às 20:58. Processo segue concluso ao Min. Cristiano Zanin; liminar ainda sem decisão.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "16/10/2026",
       "titulo": "Conclusos ao relator",
       "texto": "Processo encaminhado ao gabinete do Min. Cristiano Zanin para análise. Liminar ainda sem decisão.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "16/10/2026",
       "titulo": "Distribuído por prevenção a Zanin",
       "texto": "Relator: Min. Cristiano Zanin, por prevenção (RISTF, art. 69), por já ter julgado a TPA 81, pedido anterior da coligação de Paes negado em 08/10. Não houve sorteio.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "15/10/2026",
       "titulo": "Petição de amicus curiae",
       "texto": "Protocolada petição de amicus curiae (nº 130134) às 13:41. Relator ainda não sorteado; liminar sem decisão.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "14/10/2026",
       "titulo": "STF divulga a ação",
       "texto": "Nota oficial do STF (20h15) informa o ajuizamento da ADPF 1362 pelo PSD e resume a tese: votos de Garotinho devem contar na base da maioria absoluta. Relator ainda não sorteado.",
       "fonte": "Notícias STF",
-      "url": "https://noticias.stf.jus.br/postsnoticias/psd-pede-ao-stf-realizacao-de-segundo-turno-para-governador-do-rio-de-janeiro/"
+      "url": "https://noticias.stf.jus.br/postsnoticias/psd-pede-ao-stf-realizacao-de-segundo-turno-para-governador-do-rio-de-janeiro/",
+      "novo": false
     },
     {
       "data": "14/10/2026",
       "titulo": "Autuado",
       "texto": "Processo autuado como ADPF 1362. Número único 0187813-76.2026.1.00.0000. Ainda não distribuída.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "14/10/2026",
       "titulo": "Protocolado",
       "texto": "Petição Inicial nº 129695, protocolada em 14/10/2026 às 16:20. Requerente: PSD Diretório Nacional. Advogado: Thiago Fernandes Boverio (OAB 22432/DF). Interessado: TSE.",
       "fonte": "Portal do STF",
-      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240"
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724240",
+      "novo": false
     },
     {
       "data": "14/10/2026",
       "titulo": "PSD protocola ADPF no STF",
       "texto": "Pede suspensão da decisão do TSE e da retotalização e 2º turno Ruas x Paes em 25/10. Relator ainda não sorteado.",
       "fonte": "g1",
-      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/10/14/psd-entra-com-recurso-no-stf-para-restabelecer-segundo-turno-da-eleicao-para-governador-do-rio.ghtml"
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/10/14/psd-entra-com-recurso-no-stf-para-restabelecer-segundo-turno-da-eleicao-para-governador-do-rio.ghtml",
+      "novo": false
     }
   ],
   "contexto": [
@@ -309,28 +347,32 @@
       "titulo": "TRE-RJ retotaliza os votos",
       "texto": "Ruas é declarado eleito com 50,88% dos votos válidos.",
       "fonte": "O Globo",
-      "url": "https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/10/14/partido-de-paes-faz-novo-pedido-ao-stf-para-anular-eleicao-de-douglas-ruas-e-realizar-segundo-turno-ao-governo-do-rio.ghtml"
+      "url": "https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/10/14/partido-de-paes-faz-novo-pedido-ao-stf-para-anular-eleicao-de-douglas-ruas-e-realizar-segundo-turno-ao-governo-do-rio.ghtml",
+      "novo": false
     },
     {
       "data": "08/10/2026",
       "titulo": "Zanin nega TPA 81",
       "texto": "Ministro nega pedido da coligação de Paes; Paes desiste publicamente.",
       "fonte": "STF",
-      "url": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-pedido-de-coligacao-e-mantem-decisao-do-tse-que-invalidou-votos-de-anthony-garotinho-no-rj/"
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-pedido-de-coligacao-e-mantem-decisao-do-tse-que-invalidou-votos-de-anthony-garotinho-no-rj/",
+      "novo": false
     },
     {
       "data": "08/10/2026",
       "titulo": "TSE anula votos de Garotinho",
       "texto": "Decisão por 5 a 2.",
       "fonte": "STF",
-      "url": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-pedido-de-coligacao-e-mantem-decisao-do-tse-que-invalidou-votos-de-anthony-garotinho-no-rj/"
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-pedido-de-coligacao-e-mantem-decisao-do-tse-que-invalidou-votos-de-anthony-garotinho-no-rj/",
+      "novo": false
     },
     {
       "data": "1º turno",
       "titulo": "Resultado para governador do RJ",
       "texto": "Ruas 4.271.199 (49,27%) · Paes 3.706.984 (42,76%) · Garotinho 274.411 votos, com registro indeferido.",
       "fonte": "Folha",
-      "url": "https://www1.folha.uol.com.br/poder/2026/10/eduardo-paes-abre-nova-frente-no-stf-para-tentar-realizacao-de-2o-turno-no-rj.shtml"
+      "url": "https://www1.folha.uol.com.br/poder/2026/10/eduardo-paes-abre-nova-frente-no-stf-para-tentar-realizacao-de-2o-turno-no-rj.shtml",
+      "novo": false
     }
   ],
   "fontes": [
