@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-15 13:55",
-  "atualizado_em": "15/12/2026 13:55",
+  "novidade_id": "2026-12-15 17:55",
+  "atualizado_em": "15/12/2026 17:55",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Cármen Lúcia acompanha Zanin: STF tem 4 a 1 contra a ação do PSD por 2º turno no Rio; julgamento termina hoje às 23h59",
   "resumo": "Na segunda (14), Dias Toffoli votou com Zanin e Moraes para extinguir a ADPF 1362 do PSD sem mérito; Gilmar Mendes divergiu. Placar de 3 a 1; votação no plenário virtual vai até 15/12, antes da diplomação de Ruas (18/12).",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "15/12/2026",
+      "novo": true,
+      "titulo": "G1: Dino acompanha Gilmar e placar no STF fica 4 a 2 contra a ação do PSD por 2º turno no Rio",
+      "texto": "Flávio Dino divergiu do relator Zanin e votou para o STF analisar a ação do PSD; Cármen Lúcia acompanhou a extinção. Placar: 4 a 2. Plenário virtual termina às 23h59 desta terça (15).",
+      "texto_completo": "Segundo o g1 (15/12/2026), os ministros Cármen Lúcia e Flávio Dino votaram em sentidos opostos na ação do PSD que pede 2º turno na eleição para governador do Rio entre Eduardo Paes e Douglas Ruas. Cármen acompanhou o relator Cristiano Zanin, Alexandre de Moraes e Dias Toffoli pela extinção; Dino seguiu a divergência de Gilmar Mendes, para que o Supremo analise o caso. O placar ficou 4 a 2 pela extinção, ainda sem maioria (são necessários 6 votos entre 10 ministros). O julgamento no plenário virtual está previsto para terminar às 23h59 desta terça-feira (15). A ação questiona a exclusão dos 274.411 votos de Anthony Garotinho pelo TSE, que levou Ruas a 50,88% no 1º turno.",
+      "fonte": "g1",
+      "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/15/votacao-stf-acao-2o-turno-no-rj.ghtml"
+    },
     {
       "data": "15/12/2026",
       "novo": true,
