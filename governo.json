@@ -1,19 +1,34 @@
 {
- "novidade_id": "2026-12-14 12:00",
- "atualizado_em": "14/12/2026 12:00",
+ "novidade_id": "2026-12-18 08:40",
+ "atualizado_em": "18/12/2026 08:40",
  "contra": "Diário Oficial do Estado do Rio de Janeiro",
- "assunto": "trocas no 1º escalão estadual: secretário e subsecretário de Estado, presidentes de autarquias e empresas, CEDAE e Águas do Rio (concessionária privada)",
+ "assunto": "trocas no 1º escalão estadual: secretário e subsecretário de Estado, chefe de gabinete de secretarias e órgãos estaduais, presidentes de autarquias e empresas estaduais (inclui CEDAE)",
  "resumo": "Lista única de quem entrou e quem saiu. Cada card é uma troca publicada no DOERJ, com cargo, data e link da edição.",
- "vazio": "Leitura 14/11 a 14/12/2026 parcial: edições acessíveis lidas pelos Atos do Governador; datas sem permissão de acesso (14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12) e Extra de 10/12 pendentes. Não é ausência de atos.",
+ "vazio": "Leitura 14/11 a 18/12/2026 parcial: edições acessíveis lidas pelos Atos do Governador, incluindo os Extras de 10/12 e 14/12 e as edições de 15 a 18/12/2026; datas sem permissão de acesso (14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12) seguem pendentes. Não é ausência de atos.",
  "status": {
   "Fonte": "DOERJ · ioerj.com.br",
-  "Escopo": "Secretário, Subsecretário de Estado, presidentes (inclui CEDAE)",
-  "Exceção": "Águas do Rio: concessionária privada",
-  "Fora": "Vices, diretores, cargos menores, Alerj, municípios",
-  "Período varrido": "03 a 13/11/2026 (Parte I; 07 e 08/11 sem edição; 09 e 10/11 lidas, só o ato de 09/11 no escopo; 11, 12 e 13/11 lidas, nenhum ato no escopo)"
+  "Escopo": "Secretário e Subsecretário de Estado, chefe de gabinete, presidentes de autarquias e empresas (inclui CEDAE)",
+  "Fora": "Águas do Rio e concessionárias, vices, diretores, cargos menores, Alerj, municípios",
+  "Período varrido": "14/11 a 18/12/2026, leitura parcial: edições acessíveis lidas pelos Atos do Governador (inclui Extras de 10/12 e 14/12 e edições de 15 a 18/12); sem permissão de acesso: 14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12"
  },
  "status_novos": [],
  "itens": [
+  {
+   "data": "18/12/2026",
+   "novo": true,
+   "tipo": "saida",
+   "pessoa_entrou": "",
+   "pessoa_saiu": "Barbara Caballero de Andrade",
+   "cargo": "Presidente",
+   "orgao": "Instituto de Segurança Pública do Estado do Rio de Janeiro (ISP/RioSegurança), autarquia estadual",
+   "esfera": "estadual",
+   "natureza": "exoneração",
+   "titulo": "Saiu Barbara Caballero de Andrade; sucessor não identificado",
+   "texto": "Exoneração, a pedido, de Barbara Caballero de Andrade do cargo de Presidente do Instituto de Segurança Pública do Estado do Rio de Janeiro (ISP/RioSegurança), autarquia estadual, a contar de 17/12/2026. Sucessor não identificado nas edições do DOERJ de 15 a 18/12/2026.",
+   "fonte": "DOERJ nº 232 · Parte I · 18/12/2026 · pág. 3 · matéria 2785838",
+   "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VVd0Tk1VOVZSa1ZQUkUxMFRrVk5NVkpwTURCTmVteENURlJzUWs1VVozUk5lbEpEVVd0Vk1rNXFTa0pOVkZFMFRWUmpOVTU2VlRWTmVtZDNUbWM5UFE9PQ==&p=Mw==",
+   "texto_completo": "No DOERJ nº 232, Parte I, de 18/12/2026, pág. 3 (matéria Id 2785838), nos Atos do Governador em exercício, foi publicado Decreto de 17/12/2026 exonerando, a pedido e com validade a contar de 17/12/2026, Barbara Caballero de Andrade, ID Funcional nº 50373820/3, do cargo de Presidente, símbolo PR-1, do Instituto de Segurança Pública do Estado do Rio de Janeiro - RIOSEGURANCA (processo SEI-090002/000658/2026). O ISP é autarquia vinculada à Secretaria de Estado de Segurança Pública. A matéria não traz nomeação de substituto, e as edições de 15 a 18/12/2026 não trazem sucessor; sucessor não identificado, sem inferir inexistência."
+  },
   {
    "data": "08/12/2026",
    "novo": true,
@@ -25,10 +40,10 @@
    "esfera": "estadual",
    "natureza": "exoneração",
    "titulo": "Saiu Claudio de Castro Rizzo; sucessor não identificado",
-   "texto": "Exoneração de Claudio de Castro Rizzo do cargo de Subsecretário (Subsecretaria Executiva) da Secretaria de Estado do Trabalho e Renda, a contar de 07/12/2026. Sucessor não identificado na mesma matéria.",
+   "texto": "Exoneração de Claudio de Castro Rizzo do cargo de Subsecretário (Subsecretaria Executiva) da Secretaria de Estado do Trabalho e Renda, a contar de 07/12/2026. A nomeação de Jose Eduardo Magalhaes da Silva para o cargo, publicada em 16/12/2026, foi tornada sem efeito em 17/12/2026. Sucessor não identificado.",
    "fonte": "DOERJ Parte I · 08/12/2026 · pág. 2 · matéria 2783028",
    "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?session=VFRCSk5FMVVRa1pPYW1OMFVWVmFSVkZUTURCU1JHaEVURlZGTTFGcVdYUlNhbGt3VDBSVk1sSkVXWGhOYTAxNA==&p=Mg==",
-   "texto_completo": "No DOERJ Parte I de 08/12/2026, pág. 2 (matéria Id 2783028), foi publicado Decreto de 07/12/2026 exonerando Claudio de Castro Rizzo do cargo de Subsecretário (símbolo SS) da Subsecretaria Executiva da Secretaria de Estado do Trabalho e Renda, com validade a contar de 07/12/2026 (processo SEI-400001/001156/2026). A matéria não traz nomeação de substituto; sucessor não identificado, sem inferir inexistência."
+   "texto_completo": "No DOERJ Parte I de 08/12/2026, pág. 2 (matéria Id 2783028), foi publicado Decreto de 07/12/2026 exonerando Claudio de Castro Rizzo do cargo de Subsecretário (símbolo SS) da Subsecretaria Executiva da Secretaria de Estado do Trabalho e Renda, com validade a contar de 07/12/2026 (processo SEI-400001/001156/2026). A matéria não traz nomeação de substituto; sucessor não identificado, sem inferir inexistência. No DOERJ nº 230 de 16/12/2026, pág. 2, foi publicada a nomeação de Jose Eduardo Magalhaes da Silva para esse cargo, anteriormente ocupado por Claudio de Castro Rizzo, com validade a contar de 07/12/2026; porém, no DOERJ nº 231 de 17/12/2026, pág. 22 (matéria Id 2785456), essa nomeação foi tornada sem efeito. Sucessor segue não identificado."
   },
   {
    "data": "09/11/2026",
