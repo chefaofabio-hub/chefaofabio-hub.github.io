@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-18 08:48",
-  "atualizado_em": "18/12/2026 08:48",
+  "novidade_id": "2026-12-18 17:55",
+  "atualizado_em": "18/12/2026 17:55",
   "status": {
     "relator": "Min. Cristiano Zanin",
     "liminar": "Indeferida em 12/11/2026 (decisão monocrática de Zanin). Mérito ainda não julgado.",
@@ -81,7 +81,7 @@
       "texto_completo": "A CNN Brasil (16/12/2026, 21h30, atualizada em 17/12 às 17h38) informou que Eduardo Paes (PSD) vai manter na Justiça Eleitoral a contestação ao resultado da eleição para governador do Rio, mesmo depois de o STF rejeitar, em 15/12, a ação que pedia segundo turno.\n\nÀ CNN, o advogado Felipe Santa Cruz afirmou que já há recurso apresentado ao TSE. Segundo ele, a defesa pretende insistir na discussão sobre a validade dos votos recebidos por Anthony Garotinho, cuja candidatura foi depois indeferida. Santa Cruz disse estar otimista: “Nós temos absoluta certeza, por exemplo, que essa matéria, a médio prazo, deve ser julgada favoravelmente à tese do PSD”. Ele reconheceu, porém, que a demora na tramitação pode comprometer um segundo turno.\n\nA CNN lembra que a decisão do STF, por 7 votos a 3, não analisou o mérito, e que a maioria entendeu que o PSD deveria esgotar os recursos no TSE antes de levar a discussão ao Supremo. Segundo o advogado, o recurso no TSE busca fazer a Corte analisar a questão constitucional, isto é, se o dispositivo da lei de 1965 foi recepcionado pela Constituição de 1988. A defesa também usa parecer do ex-ministro Ayres Britto.\n\nInformação da imprensa, com base na declaração do advogado; não confirmada aqui em fonte oficial do TSE.",
       "fonte": "CNN Brasil",
       "url": "https://www.cnnbrasil.com.br/politica/apos-derrota-no-stf-paes-mantera-na-justica-disputa-por-2o-turno-no-rj/",
-      "novo": true
+      "novo": false
     },
     {
       "data": "16/12/2026",
@@ -90,7 +90,7 @@
       "texto_completo": "O Valor Econômico (16/12/2026, 19h08) informou que, mesmo com a decisão do STF de rejeitar o pedido do PSD por segundo turno no Rio, o partido vai insistir no tema na Justiça Eleitoral. O advogado Felipe Santa Cruz, que representa a legenda, disse que o PSD apresentará novo recurso ao TSE.\n\nA reportagem lembra que o STF decidiu, por maioria de 7 votos a 3, não aceitar o pleito, encaminhando a extinção do processo sem análise do mérito, o que mantém, na prática, a decisão do TSE que declarou Douglas Ruas eleito no primeiro turno. A diplomação de Ruas estava prevista para sexta-feira, 18/12.\n\nPara Santa Cruz, o STF não analisou o mérito da necessidade de segundo turno, apenas a admissibilidade da ação, e a maioria entendeu que a questão deveria ser resolvida primeiro em processo que tramita no TSE, onde ainda há embargos do partido. Ele disse ter “absoluta certeza” de que a tese do PSD deve ser acolhida a médio prazo, mas reconheceu que a demora enfraquece a possibilidade de segundo turno.\n\nO especialista Guilherme Barcelos avaliou, na mesma matéria, que a ação está extinta e que, ao que lhe parece, não haverá segundo turno. Procurado, o governador eleito disse que não comentaria o caso. Informação da imprensa, com base na declaração do advogado; não confirmada aqui em fonte oficial do TSE.",
       "fonte": "Valor Econômico",
       "url": "https://valor.globo.com/politica/noticia/2026/12/16/psd-vai-apresentar-novo-recurso-ao-tse-por-segundo-turno-ao-governo-do-rio.ghtml",
-      "novo": true
+      "novo": false
     },
     {
       "data": "15/12/2026",
@@ -99,7 +99,7 @@
       "texto_completo": "O Supremo Tribunal Federal informou, em nota oficial publicada em 16/12/2026 às 9h30, que decidiu, por maioria, rejeitar a ADPF 1362, em que o PSD pedia a realização do segundo turno para governador do Rio de Janeiro. A decisão foi tomada na sessão virtual encerrada na terça-feira, 15/12/2026. Prevaleceu o entendimento de que a ADPF não é o instrumento processual adequado para questionar a decisão do TSE que garantiu a eleição de Douglas Ruas (PL) no primeiro turno.\n\nSegundo a nota, prevaleceu o voto do relator, ministro Cristiano Zanin, para quem o PSD usou a ADPF de forma inadequada, para substituir os recursos previstos na legislação eleitoral. Quando o partido apresentou a ação, ainda havia recursos pendentes no TSE. Zanin destacou que o resultado da eleição ainda pode ser questionado pelas vias recursais próprias, inclusive por recurso extraordinário ao próprio STF, depois de esgotados os recursos na Justiça Eleitoral, e que a ADPF não pode antecipar nem substituir a análise de uma controvérsia ainda em discussão nas instâncias de origem.\n\nAcompanharam o relator a ministra Cármen Lúcia e os ministros Alexandre de Moraes, Dias Toffoli, Nunes Marques, Luiz Fux e André Mendonça. Divergiu o ministro Gilmar Mendes, acompanhado pelos ministros Edson Fachin, presidente do STF, e Flávio Dino. Para essa corrente, a subsidiariedade deve ser lida a partir da proteção da ordem constitucional como um todo, e a ação não questionaria apenas uma decisão do TSE, mas também uma interpretação com potencial de aplicação em eleições futuras. Gilmar não analisou o mérito.\n\nA CNN Brasil, o Valor e a Folha registraram placar de 7 votos a 3 contra a ação. O caso envolve a exclusão dos 274.411 votos de Anthony Garotinho; sem eles, Ruas passou de 49,27% para 50,88% e foi eleito no primeiro turno. A rejeição da ADPF não é uma nova decisão sobre a liminar, que Zanin já havia indeferido em 12/11/2026.",
       "fonte": "STF",
       "url": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-acao-do-psd-para-questionar-resultado-da-eleicao-para-governador-do-rio/",
-      "novo": true
+      "novo": false
     },
     {
       "data": "14/12/2026",
@@ -433,13 +433,22 @@
   "stf_nota": "ADPF 1362",
   "segundo_turno": [
     {
+      "data": "18/12/2026",
+      "titulo": "Imprensa (Folha, Valor, G1, CBN): TRE-RJ diploma Douglas Ruas governador eleito; disputa do PSD pelo 2º turno segue no TSE",
+      "texto": "O TRE-RJ diplomou Douglas Ruas como governador eleito nesta sexta (18/12), no Theatro Municipal. Segundo a Folha e o Valor, a diplomação ocorre três dias depois de o STF rejeitar a ADPF do PSD, e o debate sobre o 2º turno deve continuar no TSE, onde a coligação de Paes mantém recurso. Informação da imprensa.",
+      "texto_completo": "O Tribunal Regional Eleitoral do Rio de Janeiro (TRE-RJ) diplomou nesta sexta-feira (18/12/2026), em cerimônia no Theatro Municipal, no Centro do Rio, o governador eleito Douglas Ruas (PL) e a vice-governadora eleita, Fernanda Louback. Segundo o G1, foram diplomados 124 eleitos, entre governador, vice, senador, deputados e suplentes. Ruas recebeu o diploma das mãos do presidente do TRE-RJ, desembargador Claudio de Mello Tavares. A posse está marcada para 6 de janeiro de 2027.\n\nA Folha (18/12, 12h16) lembrou que a cerimônia ocorreu três dias depois de o STF rejeitar a ação do PSD que pedia um segundo turno entre Ruas e Eduardo Paes (PSD). Segundo o jornal, o debate sobre o segundo turno deve continuar no TSE, onde a coligação de Paes mantém um recurso contra a decisão de anular os votos de Anthony Garotinho. A Folha também registra que o PSD tentou acelerar a análise ao levar uma ADPF diretamente ao STF, buscando uma decisão antes da diplomação e da posse, quando se avalia que diminuem as condições políticas para reverter a vitória de Ruas.\n\nO Valor (18/12, 12h51) publicou que a diplomação aconteceu \"em meio ao impasse sobre a realização de segundo turno\" e que o PSD \"pretende apresentar novo recurso contra o resultado das eleições\" ao TSE. Essa intenção já havia sido noticiada em 16/12, com base em declaração do advogado do partido, e não foi confirmada aqui em fonte oficial do TSE.\n\nA CBN (18/12, 17h35) também noticiou a diplomação e lembrou que a retotalização, após a anulação de cerca de 274 mil votos de Garotinho, levou Ruas de 49,27% para 50,88% dos votos válidos, e que a ação do PSD no STF pedindo o segundo turno foi rejeitada.\n\nInformação baseada na imprensa.",
+      "fonte": "Folha de S.Paulo, Valor Econômico, G1 e CBN",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml",
+      "novo": true
+    },
+    {
       "data": "16/12/2026",
       "titulo": "Imprensa (CNN): advogado do PSD diz que já há recurso apresentado ao TSE por 2º turno",
       "texto": "Segundo a CNN Brasil (16/12, atualizada em 17/12), o advogado Felipe Santa Cruz afirmou que já há recurso apresentado ao TSE e que a defesa vai insistir na validade dos votos de Garotinho. Informação da imprensa, com base na fala do advogado; não confirmada aqui em fonte oficial.",
       "texto_completo": "A CNN Brasil (16/12/2026, 21h30, atualizada em 17/12 às 17h38) informou que Eduardo Paes (PSD) vai manter na Justiça Eleitoral a contestação ao resultado da eleição para governador do Rio, mesmo depois de o STF rejeitar, em 15/12, a ação que pedia segundo turno.\n\nÀ CNN, o advogado Felipe Santa Cruz afirmou que já há recurso apresentado ao TSE. Segundo ele, a defesa pretende insistir na discussão sobre a validade dos votos recebidos por Anthony Garotinho, cuja candidatura foi depois indeferida. Santa Cruz disse estar otimista: “Nós temos absoluta certeza, por exemplo, que essa matéria, a médio prazo, deve ser julgada favoravelmente à tese do PSD”. Ele reconheceu, porém, que a demora na tramitação pode comprometer um segundo turno.\n\nA CNN lembra que a decisão do STF, por 7 votos a 3, não analisou o mérito, e que a maioria entendeu que o PSD deveria esgotar os recursos no TSE antes de levar a discussão ao Supremo. Segundo o advogado, o recurso no TSE busca fazer a Corte analisar a questão constitucional, isto é, se o dispositivo da lei de 1965 foi recepcionado pela Constituição de 1988. A defesa também usa parecer do ex-ministro Ayres Britto.\n\nInformação da imprensa, com base na declaração do advogado; não confirmada aqui em fonte oficial do TSE.",
       "fonte": "CNN Brasil",
       "url": "https://www.cnnbrasil.com.br/politica/apos-derrota-no-stf-paes-mantera-na-justica-disputa-por-2o-turno-no-rj/",
-      "novo": true
+      "novo": false
     },
     {
       "data": "16/12/2026",
@@ -448,7 +457,7 @@
       "texto_completo": "O Valor Econômico (16/12/2026, 19h08) informou que, mesmo com a decisão do STF de rejeitar o pedido do PSD por segundo turno no Rio, o partido vai insistir no tema na Justiça Eleitoral. O advogado Felipe Santa Cruz, que representa a legenda, disse que o PSD apresentará novo recurso ao TSE.\n\nA reportagem lembra que o STF decidiu, por maioria de 7 votos a 3, não aceitar o pleito, encaminhando a extinção do processo sem análise do mérito, o que mantém, na prática, a decisão do TSE que declarou Douglas Ruas eleito no primeiro turno. A diplomação de Ruas estava prevista para sexta-feira, 18/12.\n\nPara Santa Cruz, o STF não analisou o mérito da necessidade de segundo turno, apenas a admissibilidade da ação, e a maioria entendeu que a questão deveria ser resolvida primeiro em processo que tramita no TSE, onde ainda há embargos do partido. Ele disse ter “absoluta certeza” de que a tese do PSD deve ser acolhida a médio prazo, mas reconheceu que a demora enfraquece a possibilidade de segundo turno.\n\nO especialista Guilherme Barcelos avaliou, na mesma matéria, que a ação está extinta e que, ao que lhe parece, não haverá segundo turno. Procurado, o governador eleito disse que não comentaria o caso. Informação da imprensa, com base na declaração do advogado; não confirmada aqui em fonte oficial do TSE.",
       "fonte": "Valor Econômico",
       "url": "https://valor.globo.com/politica/noticia/2026/12/16/psd-vai-apresentar-novo-recurso-ao-tse-por-segundo-turno-ao-governo-do-rio.ghtml",
-      "novo": true
+      "novo": false
     },
     {
       "data": "15/12/2026",
@@ -457,7 +466,7 @@
       "texto_completo": "O Supremo Tribunal Federal informou, em nota oficial publicada em 16/12/2026 às 9h30, que decidiu, por maioria, rejeitar a ADPF 1362, em que o PSD pedia a realização do segundo turno para governador do Rio de Janeiro. A decisão foi tomada na sessão virtual encerrada na terça-feira, 15/12/2026. Prevaleceu o entendimento de que a ADPF não é o instrumento processual adequado para questionar a decisão do TSE que garantiu a eleição de Douglas Ruas (PL) no primeiro turno.\n\nSegundo a nota, prevaleceu o voto do relator, ministro Cristiano Zanin, para quem o PSD usou a ADPF de forma inadequada, para substituir os recursos previstos na legislação eleitoral. Quando o partido apresentou a ação, ainda havia recursos pendentes no TSE. Zanin destacou que o resultado da eleição ainda pode ser questionado pelas vias recursais próprias, inclusive por recurso extraordinário ao próprio STF, depois de esgotados os recursos na Justiça Eleitoral, e que a ADPF não pode antecipar nem substituir a análise de uma controvérsia ainda em discussão nas instâncias de origem.\n\nAcompanharam o relator a ministra Cármen Lúcia e os ministros Alexandre de Moraes, Dias Toffoli, Nunes Marques, Luiz Fux e André Mendonça. Divergiu o ministro Gilmar Mendes, acompanhado pelos ministros Edson Fachin, presidente do STF, e Flávio Dino. Para essa corrente, a subsidiariedade deve ser lida a partir da proteção da ordem constitucional como um todo, e a ação não questionaria apenas uma decisão do TSE, mas também uma interpretação com potencial de aplicação em eleições futuras. Gilmar não analisou o mérito.\n\nA CNN Brasil, o Valor e a Folha registraram placar de 7 votos a 3 contra a ação. O caso envolve a exclusão dos 274.411 votos de Anthony Garotinho; sem eles, Ruas passou de 49,27% para 50,88% e foi eleito no primeiro turno. A rejeição da ADPF não é uma nova decisão sobre a liminar, que Zanin já havia indeferido em 12/11/2026.",
       "fonte": "STF",
       "url": "https://noticias.stf.jus.br/postsnoticias/stf-rejeita-acao-do-psd-para-questionar-resultado-da-eleicao-para-governador-do-rio/",
-      "novo": true
+      "novo": false
     },
     {
       "data": "07/12/2026",
@@ -677,7 +686,5 @@
       "url": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/10/08/paes-vai-ao-stf-contra-decisao-do-tse-sobre-votos-de-garotinho-e-pede-realizacao-do-2o-turno-no-rj.ghtml"
     }
   ],
-  "status_novos": [
-    "situacao"
-  ]
+  "status_novos": []
 }
