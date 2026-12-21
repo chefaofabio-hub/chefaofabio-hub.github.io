@@ -4,12 +4,12 @@
  "contra": "Diário Oficial do Estado do Rio de Janeiro",
  "assunto": "trocas no 1º escalão estadual: secretário e subsecretário de Estado, chefe de gabinete de secretarias e órgãos estaduais, presidentes de autarquias e empresas estaduais (inclui CEDAE)",
  "resumo": "Lista única de quem entrou e quem saiu. Cada card é uma troca publicada no DOERJ, com cargo, data e link da edição.",
- "vazio": "Leitura 14/11 a 18/12/2026 parcial: edições acessíveis lidas pelos Atos do Governador, incluindo os Extras de 10/12 e 14/12 e as edições de 15 a 18/12/2026; datas sem permissão de acesso (14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12) seguem pendentes. Não é ausência de atos.",
+ "vazio": "Leitura 14/11 a 21/12/2026 parcial: edições acessíveis lidas pelos Atos do Governador, incluindo os Extras de 10/12, 14/12 e 18/12 (nº 232-A) e as edições de 15 a 18/12 e de 21/12/2026 (nº 233); sem ato novo no escopo no Extra nº 232-A de 18/12 e na edição de 21/12/2026. 19 e 20/12/2026 (sábado e domingo) sem edição listada no site (mensagem 'sem permissão ou data não encontrada'). Datas sem permissão de acesso (14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12) seguem pendentes. Não é ausência de atos.",
  "status": {
   "Fonte": "DOERJ · ioerj.com.br",
   "Escopo": "Secretário e Subsecretário de Estado, chefe de gabinete, presidentes de autarquias e empresas (inclui CEDAE)",
   "Fora": "Águas do Rio e concessionárias, vices, diretores, cargos menores, Alerj, municípios",
-  "Período varrido": "14/11 a 18/12/2026, leitura parcial: edições acessíveis lidas pelos Atos do Governador (inclui Extras de 10/12 e 14/12 e edições de 15 a 18/12); sem permissão de acesso: 14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12"
+  "Período varrido": "14/11 a 21/12/2026, leitura parcial: edições acessíveis lidas pelos Atos do Governador (inclui Extras de 10/12, 14/12 e 18/12 nº 232-A e edições de 15 a 18/12 e 21/12); 19-20/12 sem edição listada; sem permissão de acesso: 14/11, 15/11, 20-22/11, 28-29/11, 05-06/12, 12-13/12"
  },
  "status_novos": [],
  "itens": [
