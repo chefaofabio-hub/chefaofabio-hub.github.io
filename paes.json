@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-18 13:52",
-  "atualizado_em": "18/12/2026 13:52",
+  "novidade_id": "2026-12-22 09:48",
+  "atualizado_em": "22/12/2026 09:48",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Ruas é diplomado governador do RJ após STF barrar ADPF do PSD; coligação de Paes mantém recurso no TSE",
   "resumo": "Douglas Ruas (PL) foi diplomado governador eleito do Rio em 18/12 pelo TRE-RJ, três dias após o STF extinguir por 7 a 3 a ação do PSD por 2º turno. A coligação de Eduardo Paes mantém recurso no TSE sobre os 274.411 votos de Anthony Garotinho, mas a diplomação reduz a janela política para reverter o resultado.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "22/12/2026",
+      "novo": true,
+      "titulo": "O Dia: com futuro ainda em aberto, Paes diz que fica no Rio para articular 2028 e apoiar reeleição de Cavaliere",
+      "texto": "Segundo a coluna Informe do Dia (Sidney Rezende), Eduardo Paes e Pedro Paulo (PSD) afirmam que permanecerão no Rio; ex-prefeito manterá base no estado para atuar nas articulações políticas e trabalhar pela reeleição do prefeito Eduardo Cavaliere em 2028.",
+      "texto_completo": "De acordo com a coluna Informe do Dia, de Sidney Rezende, em O Dia (22/12/2026), o futuro político de Eduardo Paes e do deputado federal Pedro Paulo (PSD) segue em aberto, mas ambos afirmam que pretendem ficar no Rio de Janeiro. Segundo a publicação, Paes manterá base no estado para exercer papel ativo nas articulações políticas e trabalhar na campanha de reeleição de seu sucessor e ex-vice na prefeitura, Eduardo Cavaliere (PSD), nas eleições municipais de 2028. Já Pedro Paulo sinalizou que continuará atuante na política fluminense, sem confirmar convites ou negociações para secretarias ou ministérios.",
+      "fonte": "O Dia (Informe do Dia)",
+      "url": "https://odia.ig.com.br/colunas/informe-do-dia/2026/12/7333634-os-primeiros-nomes-para-2028.html"
+    },
     {
       "data": "18/12/2026",
       "novo": true,
