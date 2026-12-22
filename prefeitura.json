@@ -1,6 +1,6 @@
 {
- "novidade_id": "2026-12-02 09:05",
- "atualizado_em": "02/12/2026 09:05",
+ "novidade_id": "2026-12-22 08:58",
+ "atualizado_em": "22/12/2026 08:58",
  "contra": "Diário Oficial do Município",
  "assunto": "trocas no 1º escalão: secretários, subsecretários, chefes de gabinete e presidência/vice-presidência de empresas e autarquias municipais",
  "resumo": "Lista única de quem entrou e quem saiu. Cada card é uma troca publicada no Diário Oficial do Município do Rio.",
@@ -11,6 +11,19 @@
  },
  "status_novos": [],
  "itens": [
+  {
+   "data": "22/12/2026",
+   "novo": true,
+   "tipo": "saida",
+   "pessoa_saiu": "Paula de Oliveira Camargo",
+   "cargo": "Subsecretário (DAS-10.A, código 100046) – Subsecretaria de Empreendedorismo e Inovação",
+   "orgao": "Secretaria Municipal de Ciência, Tecnologia e Inovação",
+   "titulo": "Saiu Paula de Oliveira Camargo (substituto ainda não nomeado)",
+   "texto": "Subsecretária de Empreendedorismo e Inovação da Secretaria Municipal de Ciência, Tecnologia e Inovação. Exoneração pela Resolução \"P\" nº 355, de 21/12/2026, com validade a partir de 10/12/2026. Na mesma edição não houve nomeação para o código 100046.",
+   "fonte": "D.O. Rio nº 191 · 22/12/2026",
+   "url": "https://doweb.rio.rj.gov.br/portal/visualizacoes/html/15056/#e:15056",
+   "texto_completo": "No Diário Oficial do Município do Rio de 22/12/2026 (edição nº 191, id 15056), a Secretaria Municipal da Casa Civil publicou a Resolução \"P\" nº 355, de 21/12/2026: Exonerar PAULA DE OLIVEIRA CAMARGO, matrícula 11/247.992-1, Arquiteto, com validade a partir de 10 de dezembro de 2026, do Cargo em Comissão de Subsecretário, símbolo DAS-10.A, código 100046, da Subsecretaria de Empreendedorismo e Inovação, da Secretaria Municipal de Ciência, Tecnologia e Inovação. Na mesma edição não apareceu nomeação para o código 100046. Visualização: https://doweb.rio.rj.gov.br/portal/visualizacoes/html/15056/#e:15056"
+  },
   {
    "data": "02/12/2026",
    "novo": true,
