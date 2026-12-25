@@ -1,0 +1,51 @@
+/* Aba "Aprovação do governo Lula" — mesmo visual da antiga aba Pesquisas (cartões .pq, gráfico .pq-svg) */
+nav.nav a.n8,body.inv nav.nav a.n8{background:linear-gradient(180deg,#34d399 0%,#10b981 28%,#059669 62%,#065f46 100%)!important;border-color:#a7f3d0!important;border-bottom-color:#064e3b!important;box-shadow:0 6px 0 #064e3b,0 10px 18px rgba(13,27,58,.35),inset 0 2px 0 rgba(255,255,255,.45),inset 0 -3px 6px rgba(0,0,0,.22)!important}
+nav.nav a.n8 .nav-lab{white-space:normal!important;line-height:1.2!important}
+#aba-aprovacao h1{font-size:clamp(19px,5.8vw,28px)}
+#aba-aprovacao .la-inst-f{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:10px 0 4px}
+#aba-aprovacao .la-chip{border:1.5px solid #c9d6ee;border-bottom-width:3px;background:#f4f7fc;color:#163a7e;border-radius:999px;padding:6px 12px;font:800 13px Inter,system-ui,sans-serif;cursor:pointer}
+#aba-aprovacao .la-chip.on{background:linear-gradient(180deg,#1f4fa8,#163a7e);color:#fff;border-color:#163a7e}
+#aba-aprovacao .la-resumo{margin-top:10px;padding:12px;border-radius:14px;background:linear-gradient(180deg,#fff,#eef1f6);box-shadow:0 4px 0 #c9cfda,0 6px 12px rgba(0,0,0,.15)}
+#aba-aprovacao .la-rt{font-weight:900;font-size:16px;color:#163a7e;text-align:center}
+#aba-aprovacao .la-rs{font-size:12.5px;font-weight:700;color:var(--cinza);text-align:center;margin-top:2px}
+#aba-aprovacao .la-tipo{font-size:12px;font-weight:900;color:var(--cinza);text-transform:uppercase;letter-spacing:.3px;margin:9px 0 4px}
+#aba-aprovacao .la-duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#aba-aprovacao .la-tri{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+#aba-aprovacao .la-box{border-radius:12px;padding:8px 6px;text-align:center;color:#fff;font-weight:800;font-size:12.5px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+#aba-aprovacao .la-box b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+#aba-aprovacao .la-tri .la-box b{font-size:22px}
+#aba-aprovacao .vd-bg{background:linear-gradient(180deg,#2fb86c,#1e9e5a)}
+#aba-aprovacao .vm-bg{background:linear-gradient(180deg,#e0334c,#c8102e)}
+#aba-aprovacao .am-bg{background:linear-gradient(180deg,#f2b632,#d99a0b)}
+#aba-aprovacao .cz-bg{background:linear-gradient(180deg,#8b97a8,#6b7686)}
+#aba-aprovacao .la-fonte{display:block;text-align:center;font-size:12.5px;font-weight:700;margin-top:8px;color:var(--cinza)}
+#aba-aprovacao .la-fonte a{color:var(--azul);font-weight:800}
+#aba-aprovacao .pq-graf.la-bloco{margin-top:12px;padding:10px;border:1.5px solid var(--linha);border-radius:12px;border-bottom-width:3px}
+#aba-aprovacao .la-barras{display:flex;flex-direction:column;gap:5px;width:100%}
+#aba-aprovacao .la-bar{display:flex;align-items:center;gap:6px}
+#aba-aprovacao .la-bar .nm{width:78px;font-size:12px;font-weight:800;text-align:left}
+#aba-aprovacao .la-bar .tr{flex:1;height:14px;background:var(--trilho,#e6eaf2);border-radius:4px;overflow:hidden}
+#aba-aprovacao .la-bar .tr i{display:block;height:100%;border-radius:4px}
+#aba-aprovacao .la-bar .vl{width:50px;text-align:right;font-weight:900;font-size:14px;font-variant-numeric:tabular-nums}
+#aba-aprovacao .vd{color:#1e9e5a}#aba-aprovacao .vm{color:#c8102e}#aba-aprovacao .am{color:#b07d06}#aba-aprovacao .cz{color:#5f697d}
+#aba-aprovacao .pq summary{align-items:flex-start;flex-direction:column;gap:6px}
+#aba-aprovacao .pq-mini{flex:none;width:100%}
+#aba-aprovacao .la-tag{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:900;padding:2px 7px;border-radius:7px}
+#aba-aprovacao .la-tag.pos{background:#e6f7ee;color:#147a45}#aba-aprovacao .la-tag.neg{background:#fdeaed;color:#a50d26}#aba-aprovacao .la-tag.emp{background:#eef1f6;color:#333}
+#aba-aprovacao .la-tab{width:100%;border-collapse:collapse;font-size:13px;margin-top:4px}
+#aba-aprovacao .la-tab th,#aba-aprovacao .la-tab td{padding:5px 4px;border-bottom:1px solid #e6eaf2;text-align:right;font-weight:700}
+#aba-aprovacao .la-tab th:first-child,#aba-aprovacao .la-tab td:first-child,#aba-aprovacao .la-tab th:nth-child(2),#aba-aprovacao .la-tab td:nth-child(2){text-align:left}
+#aba-aprovacao .la-tab th{font-size:11.5px;color:var(--cinza)}
+#aba-aprovacao .la-wrap{overflow-x:auto}
+#aba-aprovacao .tit{color:var(--azul);font-weight:900;font-size:clamp(18px,5.2vw,24px);text-align:center;margin:18px 0 4px}
+#aba-aprovacao .nota{color:var(--cinza);font-size:13px;font-weight:600;margin:2px 0 6px;text-align:center}
+#aba-aprovacao .pq-det span{display:block}
+#aba-aprovacao .la-legs{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:center;margin:4px 0 2px;font-size:11.5px;font-weight:800;color:var(--txt)}
+#aba-aprovacao .la-leg{display:inline-flex;align-items:center;gap:4px}
+#aba-aprovacao .la-leg i{display:inline-block;width:18px;border-top:3px solid;border-radius:2px}
+#aba-aprovacao .la-pq .pq-mini{flex:none;width:100%}
+#aba-aprovacao .la-pq .pq-base a{color:var(--azul);font-weight:800}
+#aba-aprovacao .la-voltar{display:inline-block;margin:2px 0 6px;font-weight:800;color:var(--azul);text-decoration:none;font-size:14px}
+#aba-aprovacao .la-pq .pq-esq{width:100%}
+#aba-aprovacao .la-bar .nm{width:84px}
+#aba-aprovacao .la-cab{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
