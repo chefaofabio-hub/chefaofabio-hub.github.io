@@ -89,3 +89,13 @@ body.qr-aberto{overflow:hidden}
 .qr-produto-txt{flex:1;min-width:0}
 .qr-produto-nome{display:block;color:#fff;font-size:16px;margin-bottom:4px}
 .qr-produto-txt small{color:#9fb0cc}
+
+/* Botão WhatsApp (atalho para abrir o aplicativo) — logo abaixo do Leitor de código de barras */
+.vg-qr-wrap a.vg-wa{margin-top:6px;text-decoration:none!important;color:#fff!important;
+  background:linear-gradient(145deg,#3ddc78 0%,#25D366 42%,#128C7E 100%);
+  box-shadow:0 8px 0 #075E54,0 12px 22px rgba(13,27,58,.3),0 0 0 2px #c98a00,inset 0 2px 0 rgba(255,255,255,.4)}
+.vg-qr-wrap a.vg-wa:active{box-shadow:0 2px 0 #075E54,0 0 0 2px #c98a00,inset 0 3px 8px rgba(0,0,0,.35)}
+.vg-qr-ico.vg-wa-ico{width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+@media (max-width:400px){
+  .vg-qr-ico.vg-wa-ico{width:48px;height:48px}
+}
