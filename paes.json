@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-22 09:48",
-  "atualizado_em": "22/12/2026 09:48",
+  "novidade_id": "2026-12-28 13:55",
+  "atualizado_em": "28/12/2026 13:55",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Ruas é diplomado governador do RJ após STF barrar ADPF do PSD; coligação de Paes mantém recurso no TSE",
   "resumo": "Douglas Ruas (PL) foi diplomado governador eleito do Rio em 18/12 pelo TRE-RJ, três dias após o STF extinguir por 7 a 3 a ação do PSD por 2º turno. A coligação de Eduardo Paes mantém recurso no TSE sobre os 274.411 votos de Anthony Garotinho, mas a diplomação reduz a janela política para reverter o resultado.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "28/12/2026",
+      "novo": true,
+      "titulo": "Metrópoles: Paes fica fora do 1º escalão do Lula 4; Cidades vai para Kassab",
+      "texto": "Rascunho da equipe do 4º mandato de Lula deixa Paes, derrotado no RJ, sem ministério. Ele foi cotado para Cidades, mas a pasta fica com Gilberto Kassab, presidente do PSD.",
+      "texto_completo": "O Metrópoles publicou em 28/12/2026 que a composição do quarto mandato de Lula deve deixar de fora aliados derrotados nas eleições, entre eles Eduardo Paes (PSD). Segundo a reportagem, Paes perdeu no 1º turno para Douglas Ruas (PL) depois da anulação dos votos de Anthony Garotinho, acionou a Justiça para pedir 2º turno e até agora não teve sucesso. Ele foi cotado para o Ministério das Cidades, mas o posto vai ficar com o presidente do PSD, Gilberto Kassab. A outra pasta da cota do PSD, Agricultura e Pecuária, ficará com o deputado federal Domingos Neto.",
+      "fonte": "Metrópoles",
+      "url": "https://www.metropoles.com/brasil/aliados-derrotados-e-que-deixaram-de-disputar-eleicao-ficam-fora-do-lula-4"
+    },
     {
       "data": "22/12/2026",
       "novo": true,
