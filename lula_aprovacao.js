@@ -155,12 +155,10 @@ async function carregar(forcar){
   catch(x){if(!$('laResumo').innerHTML)$('laResumo').innerHTML='<div class="vazio">Não consegui carregar as pesquisas agora. Tente de novo em instantes.</div>'}
   finally{carregando=false}
 }
+// Página dedicada lula_aprovacao.html: carrega e mostra direto (sem depender de hash).
 function abrir(){
-  const on=location.hash==='#'+A, m=$('aba-'+A); if(!m)return;
-  if(on){for(const x of document.querySelectorAll('main.aba'))x.hidden=x!==m;for(const a of document.querySelectorAll('#nav a'))a.classList.toggle('atual',a.dataset.aba===A);carregar(true);window.scrollTo(0,0)}
-  else m.hidden=true;
+  const m=$('aba-'+A); if(!m)return;
+  m.hidden=false; carregar(true);
 }
-window.addEventListener('hashchange',abrir);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',abrir);else abrir();
-window.addEventListener('load',abrir);
 })();
