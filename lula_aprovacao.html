@@ -71,7 +71,7 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 </style>
 </head>
 <body class="la-pagina">
-<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.41</span></div>
+<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.43</span></div>
 <div class="vg-cab"><img src="icons/olho-logo.png?v=4" alt="" width="44" height="44"><b>Vigia</b><button class="vg-sair" id="btnSair" aria-label="Sair do app">⏻ Sair</button></div>
 <div class="la-voltar-topo"><a href="./" id="laVoltar">← Voltar</a></div>
 <main class="quadro aba" id="aba-aprovacao">
@@ -87,6 +87,7 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 <div class="la-voltar-fim"><a href="./">← Voltar ao início</a></div>
 <script src="inv.js?v=7"></script>
 <script src="lula_aprovacao.js?v=2"></script>
+<script src="share.js?v=1"></script>
 <script>
 // Relógio (horário de Brasília), igual ao index.
 (function(){var el=document.getElementById('relogioH');if(!el)return;var fmt=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});(function tic(){el.textContent=fmt.format(new Date());setTimeout(tic,1000-(Date.now()%1000)+5)})()})();

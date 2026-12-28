@@ -1,8 +1,8 @@
 // Service worker: guarda o "casco" do app para abrir rápido/offline e recebe os alertas de nova pesquisa.
 // Dados (TSE, pesquisas.json, push_endpoint.json) NUNCA vêm do cache se a rede responder.
-const VERSAO = "apuracao-pres-v137";
+const VERSAO = "apuracao-pres-v138";
 
-const CASCO = ["./", "index.html", "lula_aprovacao.html", "lula_aprovacao.js?v=2", "lula_aprovacao.css?v=2", "style.css?v=100", "app.js?v=109", "adpf.js?v=9", "adpf.css?v=5", "flavio.css?v=4", "ruas.js?v=6", "ruas.css?v=1", "prefeitura.css?v=1", "prefeitura.js?v=1", "governo.css?v=1", "governo.js?v=1", "paes.css?v=1", "paes.js?v=1", "leve.css?v=1", "leve.js?v=1", "inv.css?v=19", "inv.js?v=7", "qr.css?v=3", "qr.js?v=2", "lib/jsQR.min.js", "manifest.json",
+const CASCO = ["./", "index.html", "lula_aprovacao.html", "lula_aprovacao.js?v=2", "lula_aprovacao.css?v=2", "style.css?v=100", "app.js?v=109", "adpf.js?v=9", "adpf.css?v=5", "flavio.css?v=4", "ruas.js?v=6", "ruas.css?v=1", "prefeitura.css?v=1", "prefeitura.js?v=1", "governo.css?v=1", "governo.js?v=1", "paes.css?v=1", "paes.js?v=1", "leve.css?v=1", "leve.js?v=1", "inv.css?v=19", "inv.js?v=7", "qr.css?v=3", "qr.js?v=2", "lib/jsQR.min.js", "share.js?v=1", "manifest.json",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "icons/balanca-192.png", "icons/balanca-logo.png", "icons/olho-logo.png"];
 const PESQ = "https://chefaofabio-hub.github.io/#pesquisas";
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSAO).then(c => c.addAll(CASCO)).then(() => self.skipWaiting())); });

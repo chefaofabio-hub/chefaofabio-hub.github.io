@@ -63,7 +63,7 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 <style id="sairbtn">.vg-cab{position:relative}.vg-sair{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:linear-gradient(#ff5a5a,#c00);color:#fff;border:0;border-radius:14px;padding:11px 18px;font:800 18px Inter,system-ui,sans-serif;box-shadow:0 4px 0 #7a0000,0 6px 10px rgba(0,0,0,.35);cursor:pointer}.vg-sair:active{transform:translateY(calc(-50% + 3px));box-shadow:0 1px 0 #7a0000}#telaSair{position:fixed;inset:0;z-index:99999;background:#0b0f1a;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;font-family:Inter,system-ui,sans-serif}#telaSair h2{font-size:30px;margin:14px 0}#telaSair p{color:#cbd5e1;font-size:16px;max-width:420px;line-height:1.45}#telaSair small{margin-top:28px;color:#94a3b8}</style>
 </head>
 <body>
-<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.42</span></div>
+<div class="versao-app"><span class="relogio" id="relogio" title="Hora local · horário de Brasília">🕒 <b id="relogioH">--:--:--</b> <small>Brasília</small></span><span class="ver-txt">versão 1.7.43</span></div>
 <div class="vg-cab"><img src="icons/olho-logo.png?v=4" alt="" width="44" height="44"><b>Vigia</b><button class="vg-sair" id="btnSair" aria-label="Sair do app">⏻ Sair</button></div>
 <div class="vg-qr-wrap">
   <button type="button" class="vg-qr" id="btnQr" aria-label="Leitor de QR code">
@@ -108,7 +108,7 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
     </svg>
     <span class="vg-qr-lab">Leitor de código de barras</span>
   </button>
-  <a class="vg-qr vg-wa" id="btnWhatsApp" href="whatsapp://" aria-label="Abrir o aplicativo WhatsApp">
+  <a class="vg-qr vg-wa" id="btnWhatsApp" href="whatsapp://send" aria-label="Abrir o aplicativo WhatsApp">
     <svg class="vg-qr-ico vg-wa-ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
       <circle cx="32" cy="32" r="32" fill="#ffffff"/>
       <path fill="#25D366" d="M32 6.5C17.6 6.5 6 17.2 6 30.4c0 4.6 1.4 8.9 3.9 12.5L6.6 56.5l14.3-3.8c3.3 1.7 7.1 2.6 11.1 2.6 14.4 0 26-10.7 26-23.9S46.4 6.5 32 6.5z"/>
@@ -375,25 +375,25 @@ nav.nav a:active{transform:translateY(4px)!important;border-bottom-width:2px!imp
 <script src="inv.js?v=7"></script>
 <script src="lib/jsQR.min.js"></script>
 <script src="qr.js?v=2"></script>
+<script src="share.js?v=1"></script>
 <div id="telaSair" hidden style="display:none"><img src="icons/olho-logo.png?v=4" width="72" height="72" alt="" style="border-radius:16px"><h2>App encerrado</h2><p><b>iPhone:</b> deslize de baixo para cima e arraste o Vigia para cima para fechar.<br><b>Android:</b> toque no botão de apps recentes e deslize o Vigia para fechar.</p><small>Toque na tela para voltar</small></div>
 <script>(function(){var b=document.getElementById('btnSair'),t=document.getElementById('telaSair');b.onclick=function(){try{window.close()}catch(e){}if(/Android/i.test(navigator.userAgent)){try{var n=history.length;if(n>1)history.go(-(n-1));setTimeout(function(){history.back()},150)}catch(e){}}setTimeout(function(){if(!window.closed){t.hidden=false;t.style.display='flex'}},300)};t.onclick=function(){t.hidden=true;t.style.display='none'}})();</script>
 <script>
-/* Atalho WhatsApp (1.7.42): abre o aplicativo WhatsApp direto na lista de conversas. */
+/* Atalho WhatsApp (1.7.43): no celular abre o APLICATIVO WhatsApp direto (whatsapp://send, registrado pelo WhatsApp e pelo WhatsApp Business).
+   Sem intent:// e sem página de reserva para site. Só no computador abre o WhatsApp Web. */
 (function(){
   var a = document.getElementById("btnWhatsApp");
   if (!a) return;
   var ua = navigator.userAgent || "";
-  var android = /Android/i.test(ua);
-  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
-  var INTENT = "intent://#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=https%3A%2F%2Fweb.whatsapp.com%2F;end";
-  if (android) a.href = INTENT;
-  else if (ios) a.href = "whatsapp://";
+  var mobile = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) || (navigator.maxTouchPoints > 1 && Math.min(screen.width, screen.height) < 820 && !/Windows NT|X11; Linux x86_64|CrOS/i.test(ua));
+  a.removeAttribute("target"); a.removeAttribute("rel");
+  if (mobile) a.href = "whatsapp://send";
   else { a.href = "https://web.whatsapp.com/"; a.target = "_blank"; a.rel = "noopener"; }
   a.addEventListener("click", function(ev){
     if (ev.defaultPrevented || ev.button > 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
-    if (android || ios) {
+    if (mobile) {
       ev.preventDefault();
-      window.location.href = android ? INTENT : "whatsapp://";
+      window.location.href = "whatsapp://send";
     }
   });
 })();
