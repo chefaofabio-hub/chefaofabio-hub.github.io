@@ -1,8 +1,23 @@
 {
  "titulo": "Aprovação do governo Lula",
- "atualizado_em": "25/12/2026",
+ "atualizado_em": "28/12/2026",
  "nota": "Pesquisas nacionais de aprovação e avaliação do governo do presidente Lula em 2026. \"Aprova/Desaprova\" e \"Ótimo/Bom · Regular · Ruim/Péssimo\" são perguntas diferentes e aparecem separadas. Todos os números foram conferidos nas fontes indicadas.",
  "pesquisas": [
+  {
+   "instituto": "Nexus",
+   "divulgacao": "2026-12-28",
+   "campo": "20 a 23/12/2026, presencial",
+   "entrevistas": 2006,
+   "margem": "2,2",
+   "aprova": 49,
+   "desaprova": 47,
+   "otimo_bom": 37,
+   "regular": 24,
+   "ruim_pessimo": 38,
+   "obs": "Aprovação da gestão: 49% aprovam e 47% desaprovam, estável em relação a novembro. Avaliação (pergunta separada): 37% ótimo/bom (38% em novembro), 24% regular (19% em novembro), 38% ruim/péssimo (43% em novembro).",
+   "fonte": "https://www.nexus.fsb.com.br/estudos-divulgados/governo-lula-3-termina-com-49-da-aprovacao-e-47-de-desaprovacao-2-em-cada-3-brasileiros-estao-otimistas-quanto-ao-seu-futuro-aponta-pesquisa-da-nexus/",
+   "fonte_nome": "Nexus"
+  },
   {
    "instituto": "Datafolha",
    "divulgacao": "2026-12-23",
