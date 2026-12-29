@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-28 13:55",
-  "atualizado_em": "28/12/2026 13:55",
+  "novidade_id": "2026-12-29 09:50",
+  "atualizado_em": "29/12/2026 09:50",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Ruas é diplomado governador do RJ após STF barrar ADPF do PSD; coligação de Paes mantém recurso no TSE",
   "resumo": "Douglas Ruas (PL) foi diplomado governador eleito do Rio em 18/12 pelo TRE-RJ, três dias após o STF extinguir por 7 a 3 a ação do PSD por 2º turno. A coligação de Eduardo Paes mantém recurso no TSE sobre os 274.411 votos de Anthony Garotinho, mas a diplomação reduz a janela política para reverter o resultado.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "29/12/2026",
+      "novo": true,
+      "titulo": "Relevos (coluna): retrospectiva ‘O Rio dos dois Eduardos’ destaca legado de Paes e a vitória dele na capital",
+      "texto": "Coluna de Ivan Alencar Mendes faz balanço de 2026: Paes governou o Rio até 20/3, perdeu o governo do estado para Douglas Ruas, mas teve 53,5% dos válidos na capital, segundo o TSE.",
+      "texto_completo": "Em coluna de opinião publicada no Relevos em 29/12/2026, Ivan Alencar Mendes faz uma retrospectiva do ano no Rio com os dois prefeitos: Eduardo Paes, que governou até 20 de março, e Eduardo Cavaliere, que o sucedeu. O texto lembra que Paes é quem mais tempo governou a cidade (13 anos e dois meses), cita a expansão do BRT e a criação da Força Municipal, e registra que, na disputa pelo governo do estado, Paes perdeu para Douglas Ruas (PL), declarado eleito no 1º turno com 50,88% após o TSE anular os votos de Anthony Garotinho. Na capital, segundo o resultado oficial do TSE citado pela coluna, Paes teve 1.730.683 votos (53,5% dos válidos), 411 mil a mais que o adversário.",
+      "fonte": "Relevos",
+      "url": "https://relevos.com.br/opiniao/o-rio-dos-dois-eduardos-paes-cavaliere-retrospectiva-2026/"
+    },
     {
       "data": "28/12/2026",
       "novo": true,
