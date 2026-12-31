@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-31 05:50",
-  "atualizado_em": "31/12/2026 05:50",
+  "novidade_id": "2026-12-31 14:00",
+  "atualizado_em": "31/12/2026 14:00",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Ruas é diplomado governador do RJ após STF barrar ADPF do PSD; coligação de Paes mantém recurso no TSE",
   "resumo": "Douglas Ruas (PL) foi diplomado governador eleito do Rio em 18/12 pelo TRE-RJ, três dias após o STF extinguir por 7 a 3 a ação do PSD por 2º turno. A coligação de Eduardo Paes mantém recurso no TSE sobre os 274.411 votos de Anthony Garotinho, mas a diplomação reduz a janela política para reverter o resultado.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "30/12/2026",
+      "novo": true,
+      "titulo": "TMC: retrospectiva '50 anos em 1' destaca derrota de Paes para Ruas e diz que ações do PSD por 2º turno ainda têm etapas em andamento",
+      "texto": "Retrospectiva da política no RJ em 2026 relembra a saída de Paes da prefeitura em 20/03, a derrota para Douglas Ruas no 1º turno após a anulação dos votos de Garotinho e o apoio 'incerto' a Lula.",
+      "texto_completo": "Em retrospectiva publicada em 30/12/2026, o portal TMC (Leonardo Rezende) relembra que Eduardo Paes deixou a prefeitura em 20 de março de 2026, passando o cargo a Eduardo Cavaliere, após criar a Força Municipal Armada. O texto registra que, com os votos de Garotinho, Ruas teve 49,27% e Paes 42,76% no 1º turno, mas o TSE barrou a candidatura de Garotinho, anulou seus votos e Ruas foi eleito em 1º turno. Segundo a reportagem, o PSD e a coligação de Paes entraram com ações no TSE e no STF por um 2º turno; até agora as decisões mantêm Ruas, mas 'ainda há etapas dos processos em andamento', e a posse de Ruas está prevista para 6 de janeiro. A retrospectiva diz ainda que Lula contou com apoio incerto de Paes, que evitou algumas aparições e chegou a dizer que não era 'vassalo' do presidente.",
+      "fonte": "TMC",
+      "url": "https://tmc.com.br/politica/50-anos-em-1-politica-no-rj-e-marcada-por-confusoes-da-justica-e-operacoes-policiais/"
+    },
     {
       "data": "30/12/2026",
       "novo": true,
