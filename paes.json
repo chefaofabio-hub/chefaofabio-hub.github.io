@@ -1,6 +1,6 @@
 {
-  "novidade_id": "2026-12-29 09:50",
-  "atualizado_em": "29/12/2026 09:50",
+  "novidade_id": "2026-12-31 05:50",
+  "atualizado_em": "31/12/2026 05:50",
   "contra": "× Justiça Eleitoral · MPRJ · STF",
   "assunto": "Ruas é diplomado governador do RJ após STF barrar ADPF do PSD; coligação de Paes mantém recurso no TSE",
   "resumo": "Douglas Ruas (PL) foi diplomado governador eleito do Rio em 18/12 pelo TRE-RJ, três dias após o STF extinguir por 7 a 3 a ação do PSD por 2º turno. A coligação de Eduardo Paes mantém recurso no TSE sobre os 274.411 votos de Anthony Garotinho, mas a diplomação reduz a janela política para reverter o resultado.",
@@ -21,6 +21,15 @@
     "Ações de Paes contra Garotinho (TJRJ)"
   ],
   "itens": [
+    {
+      "data": "30/12/2026",
+      "novo": true,
+      "titulo": "Correio da Manhã (coluna Magnavita): na 2ª parte da retrospectiva, colunista diz que o favoritismo de Paes ‘derreteu’ e que o limbo sucessório do Rio acaba com a posse de Ruas em 6/1",
+      "texto": "Coluna de Cláudio Magnavita recapitula os 10 meses de interinidade no governo do RJ, as ações do PSD na Justiça e a derrota de Paes para Douglas Ruas.",
+      "texto_completo": "Em coluna publicada em 30/12/2026 no Correio da Manhã (segunda parte de uma retrospectiva), Cláudio Magnavita afirma que a posse de Douglas Ruas, marcada para 6 de janeiro, encerra um limbo de 10 meses no governo do RJ. Na análise do colunista, Paes era o favorito e chegou a ver no governo interino uma transição a seu favor, mas, após Ruas vencer no 1º turno, 'o favoritismo de Paes derreteu' e abriu-se um novo ciclo de embates judiciais pelo 2º turno. O texto também atribui à candidatura de Paes o incentivo à candidatura de Garotinho — trata-se de opinião do colunista.",
+      "fonte": "Correio da Manhã",
+      "url": "https://www.correiodamanha.com.br/colunistas/magnavita/2026/12/347044-posse-dara-fim-a-limbo-sucessorio-no-rio-que-deu-ao-judiciario-um-protagonismo-politico-inesperado-ii.html"
+    },
     {
       "data": "29/12/2026",
       "novo": true,
